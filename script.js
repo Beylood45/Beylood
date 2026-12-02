@@ -680,7 +680,8 @@
         const ex = document.createElement('div');
         ex.className = 'nav-extra';
         ex.innerHTML =
-          '<a href="signin.html" class="nav-extra-link"><span data-lang="so">Soo gal / Akoonkaaga</span><span data-lang="en" hidden>Sign in / My account</span><span data-lang="ar" hidden>تسجيل الدخول / حسابي</span><span data-lang="sw" hidden>Ingia / Akaunti yangu</span></a>';
+          '<a href="signin.html" class="nav-extra-link only-guest"><span data-lang="so">Soo gal / Is diiwaangeli</span><span data-lang="en" hidden>Sign in / Sign up</span><span data-lang="ar" hidden>تسجيل الدخول / إنشاء حساب</span><span data-lang="sw" hidden>Ingia / Jisajili</span></a>' +
+          '<a href="profile.html" class="nav-extra-link only-member"><span data-lang="so">👤 Profile-kayga</span><span data-lang="en" hidden>👤 My Profile</span><span data-lang="ar" hidden>👤 ملفي الشخصي</span><span data-lang="sw" hidden>👤 Wasifu wangu</span></a>';
         nl.appendChild(ex);
       }
     })();

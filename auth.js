@@ -242,6 +242,12 @@ function renderChip(user) {
       '<svg class="auth-chip-caret" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>' +
     '</button>' +
     '<div id="authMenu" class="auth-menu" role="menu" hidden>' +
+      '<a href="profile.html" class="auth-menu-head">' +
+        '<span class="auth-avatar">' + avatarMarkup(user) + '</span>' +
+        '<span class="auth-menu-who"><b>' + escapeHTML((user.displayName || '').trim() || firstName(user.displayName, user.email)) + '</b>' +
+        (user.email ? '<small>' + escapeHTML(user.email) + '</small>' : '') + '</span>' +
+      '</a>' +
+      '<div class="auth-menu-sep"></div>' +
       '<a href="profile.html" class="auth-menu-item" role="menuitem">' +
         '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>' +
         '<span>' + escapeHTML(myProfileLabel) + '</span>' +
@@ -261,8 +267,12 @@ function renderChip(user) {
     chip = document.createElement('div');
     chip.id = 'authChip';
     chip.className = 'auth-chip';
-    const themeBtn = document.getElementById('themeBtn');
-    navRight.insertBefore(chip, themeBtn || navRight.firstChild);
+    // Put the profile chip where "Soo gal" sits (main header row), before the ☰ button.
+    // (Theme/language now live in the top bar, so they are no longer anchors here.)
+    let anchor = navRight.querySelector('#authSlot') || navRight.querySelector('a[href="signin.html"]');
+    if (anchor && anchor.parentNode !== navRight) anchor = null;
+    if (!anchor) anchor = navRight.querySelector(':scope > .menu-btn');
+    if (anchor) navRight.insertBefore(chip, anchor); else navRight.appendChild(chip);
   }
   chip.innerHTML = html;
 
