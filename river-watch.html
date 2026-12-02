@@ -3,16 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Digniinta Webiyada ee Beylood — dhawaan: heerarka biyaha Shabeelle iyo Jubba, saadaasha 7 maalmood iyo calaamado cagaar/jaalle/cas oo beeraleyda u fudud." />
-  <meta name="robots" content="noindex, follow" />
+  <meta name="description" content="Digniinta Webiyada ee Beylood: qulqulka wabiyada Shabeelle iyo Jubba oo si toos ah u cusboonaysiinaya, saadaasha 7 maalmood iyo calaamado cagaar, jaalle iyo cas oo beeraleyda u fudud." />
   <meta name="theme-color" content="#0F3F7E" />
   <link rel="canonical" href="https://beylood.com/river-watch.html" />
-  <title>Digniinta Webiyada — Dhawaan | Beylood</title>
+  <title>Digniinta Webiyada — Shabeelle iyo Jubba | Beylood</title>
   <link rel="icon" href="assets/icon.png" />
   <link rel="apple-touch-icon" href="assets/icon.png" />
-  <meta property="og:title" content="Beylood — River Flood Watch (Coming Soon)" />
-  <meta property="og:description" content="Shabelle and Juba river levels, a 7-day outlook and simple green/yellow/red alerts for farmers. Coming soon." />
-  <meta property="og:image" content="https://beylood.com/assets/logo.png" />
+  <meta property="og:title" content="Beylood — River Flood Watch: Shabelle &amp; Juba (live)" />
+  <meta property="og:description" content="Live river-flow data for the Shabelle and Juba rivers with a 7-day outlook and simple green/yellow/red flood alerts for farmers." />
+  <meta property="og:image" content="https://beylood.com/assets/images/news-17.png" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="stylesheet" href="style.css?v=20261123c" />
@@ -20,34 +19,44 @@
   <link rel="manifest" href="manifest.json" />
   <script src="pwa.js?v=20261119" defer></script>
   <style>
-    .cs-wrap{max-width:880px;margin:0 auto}
-    .cs-card{position:relative;overflow:hidden;border-radius:22px;padding:38px 32px;color:#fff;background:linear-gradient(135deg,#0B2F63,#1E5BB0 60%,#2F80C8);box-shadow:0 18px 44px rgba(29,107,47,.22)}
-    .cs-card:after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.08)}
-    .cs-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
-    .cs-badge i{width:8px;height:8px;border-radius:50%;background:#FDE68A;box-shadow:0 0 0 4px rgba(253,230,138,.25);animation:csPulse 1.6s infinite}
-    @keyframes csPulse{50%{box-shadow:0 0 0 8px rgba(253,230,138,0)}}
-    .cs-ic{width:64px;height:64px;border-radius:18px;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;margin:20px 0 14px}
-    .cs-ic svg{width:34px;height:34px}
-    .cs-card h1{font-size:clamp(26px,4vw,36px);line-height:1.2;margin:0 0 12px;color:#fff}
-    .cs-card p.cs-lead{font-size:16px;line-height:1.65;opacity:.92;margin:0;max-width:640px}
-    .cs-h2{font-size:20px;font-weight:800;color:var(--navy-900,#0F3F7E);margin:34px 0 14px}
-    .cs-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-    .cs-feat{background:#fff;border:1px solid var(--gray-200,#E5E7EB);border-radius:16px;padding:18px}
-    .cs-feat b{display:block;font-size:15px;color:var(--navy-900,#0F3F7E);margin-bottom:6px}
-    .cs-feat span{font-size:13.5px;line-height:1.6;color:var(--gray-600,#4B5563)}
-    .cs-notify{margin-top:30px;background:var(--gray-50,#F9FAFB);border:1px solid var(--gray-200,#E5E7EB);border-radius:18px;padding:22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-    .cs-notify p{margin:0;font-size:14.5px;line-height:1.6;color:var(--gray-700,#374151);flex:1 1 300px}
-    .cs-btns{display:flex;gap:10px;flex-wrap:wrap}
-    .cs-btn{display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:12px 18px;font-weight:700;font-size:14px;text-decoration:none}
-    .cs-btn.wa{background:#25D366;color:#fff}
-    .cs-btn.em{background:#0F3F7E;color:#fff}
-    .cs-btn svg{width:18px;height:18px}
-    .cs-now{margin-top:22px;font-size:14px;color:var(--gray-600,#4B5563);line-height:1.7}
-    .cs-now a{font-weight:600}
-    html[data-theme="dark"] .cs-feat,html[data-theme="dark"] .cs-notify{background:#111827;border-color:#374151}
-    html[data-theme="dark"] .cs-feat b,html[data-theme="dark"] .cs-h2{color:#e5edf7}
-    html[data-theme="dark"] .cs-feat span,html[data-theme="dark"] .cs-notify p,html[data-theme="dark"] .cs-now{color:#c7d2e0}
-    @media(max-width:640px){.cs-grid{grid-template-columns:1fr}.cs-card{padding:30px 22px}}
+    .rw-wrap{max-width:1040px;margin:0 auto}
+    .rw-hero{border-radius:22px;padding:28px;color:#fff;background:linear-gradient(135deg,#0B2F63,#1E5BB0 60%,#2F80C8);box-shadow:0 18px 40px rgba(15,63,126,.18)}
+    .rw-hero h1{font-size:clamp(24px,4vw,34px);margin:8px 0 8px;color:#fff;line-height:1.2}
+    .rw-hero p{margin:0;opacity:.92;line-height:1.6;max-width:720px}
+    .rw-live{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:800;letter-spacing:.06em}
+    .rw-live i{width:8px;height:8px;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 4px rgba(74,222,128,.25);animation:rwPulse 1.6s infinite}
+    @keyframes rwPulse{50%{box-shadow:0 0 0 8px rgba(74,222,128,0)}}
+    .rw-legendbar{display:flex;flex-wrap:wrap;gap:8px 16px;margin:18px 0 6px;font-size:13px;color:var(--gray-600,#4B5563)}
+    .rw-legendbar span{display:inline-flex;align-items:center;gap:6px}
+    .rw-legendbar i{width:10px;height:10px;border-radius:50%}
+    .rw-summary{display:flex;gap:14px;align-items:flex-start;margin-top:18px;padding:16px 18px;border-radius:16px;border:1px solid var(--gray-200,#E5E7EB);background:#fff}
+    .rw-summary.lv1{background:#FFFBEB;border-color:#FDE68A}.rw-summary.lv2{background:#FEF2F2;border-color:#FECACA}
+    .rw-summary b{font-size:16px;color:var(--navy-900,#0F3F7E)}.rw-summary p{margin:4px 0 0;font-size:14px;line-height:1.6;color:var(--gray-700,#374151)}
+    .rw-dot{flex:0 0 14px;height:14px;border-radius:50%;margin-top:4px}
+    .rw-updated{font-size:12.5px;color:var(--gray-500,#6B7280);margin:10px 2px 0}
+    .rw-river{font-size:19px;font-weight:800;color:var(--navy-900,#0F3F7E);margin:26px 0 12px}
+    .rw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+    .rw-card{background:#fff;border:1px solid var(--gray-200,#E5E7EB);border-radius:16px;padding:16px;border-top:4px solid #16A34A}
+    .rw-card.lv1{border-top-color:#D97706}.rw-card.lv2{border-top-color:#DC2626}
+    .rw-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+    .rw-top h4{margin:0;font-size:16px;color:var(--navy-900,#0F3F7E)}
+    .rw-chip{color:#fff;font-size:11.5px;font-weight:800;border-radius:999px;padding:3px 10px}
+    .rw-now{margin-top:8px;font-size:13px;color:var(--gray-600,#4B5563)}.rw-now b{font-size:24px;color:var(--gray-900,#111827)}
+    .rw-tr{margin-left:6px;font-weight:700}
+    .rw-sub{font-size:12.5px;color:var(--gray-600,#4B5563);margin-top:2px}
+    .rw-spark{width:100%;height:64px;margin-top:10px;display:block}
+    .rw-legend{display:flex;justify-content:space-between;font-size:11px;color:var(--gray-500,#6B7280);margin-top:4px}
+    .rw-loading{padding:30px;text-align:center;color:var(--gray-500,#6B7280)}
+    .rw-retry{cursor:pointer;border:0;border-radius:999px;padding:8px 16px;background:#0F3F7E;color:#fff;font:inherit;font-weight:700}
+    .rw-info{margin-top:30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+    .rw-box{background:var(--gray-50,#F9FAFB);border:1px solid var(--gray-200,#E5E7EB);border-radius:16px;padding:18px;font-size:14px;line-height:1.65;color:var(--gray-700,#374151)}
+    .rw-box h3{margin:0 0 8px;font-size:16px;color:var(--navy-900,#0F3F7E)}
+    .rw-box ul{margin:0;padding-inline-start:18px}
+    .rw-src{font-size:12.5px;color:var(--gray-500,#6B7280);margin-top:18px;line-height:1.6}
+    html[data-theme="dark"] .rw-card,html[data-theme="dark"] .rw-summary,html[data-theme="dark"] .rw-box{background:#111827;border-color:#374151}
+    html[data-theme="dark"] .rw-summary b,html[data-theme="dark"] .rw-top h4,html[data-theme="dark"] .rw-river,html[data-theme="dark"] .rw-box h3{color:#e5edf7}
+    html[data-theme="dark"] .rw-now b{color:#fff}
+    html[data-theme="dark"] .rw-summary p,html[data-theme="dark"] .rw-box{color:#c7d2e0}
   </style>
 </head>
 <body>
@@ -82,32 +91,45 @@
 </section>
 
 <section class="section">
-  <div class="container cs-wrap">
-
-    <div class="cs-card">
-      <span class="cs-badge"><i></i><span data-lang="so">Dhawaan</span><span data-lang="en" hidden>Coming Soon</span><span data-lang="ar" hidden>قريباً</span><span data-lang="sw" hidden>Inakuja Hivi Karibuni</span></span>
-      <div class="cs-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="M8.5 6.5L12 3l3.5 3.5"/><path d="M2 17c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><path d="M2 21c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/></svg></div>
-      <h1><span data-lang="so">Digniinta Webiyada</span><span data-lang="en" hidden>River Flood Watch</span><span data-lang="ar" hidden>مراقبة فيضانات الأنهار</span><span data-lang="sw" hidden>Ufuatiliaji wa Mafuriko ya Mito</span></h1>
-      <p class="cs-lead"><span data-lang="so">Dhawaan halkan waxaad ka arki doontaa <b>heerka biyaha wabiyada Shabeelle iyo Jubba</b> iyo saadaasha maalmaha soo socda — si beeraleyda webiyada agtooda ku nool ay u diyaargaroobaan ka hor inta uusan daadku iman.</span><span data-lang="en" hidden>Coming soon: <b>Shabelle and Juba river levels</b> and the outlook for the days ahead — so riverside farmers can prepare before floods arrive.</span><span data-lang="ar" hidden>قريباً: <b>مستويات نهري شبيلي وجوبا</b> والتوقعات للأيام القادمة — ليستعد المزارعون على ضفاف الأنهار قبل وصول الفيضانات.</span><span data-lang="sw" hidden>Inakuja hivi karibuni: <b>viwango vya mito Shabelle na Juba</b> na utabiri wa siku zijazo — ili wakulima wa kando ya mito wajiandae kabla ya mafuriko kufika.</span></p>
+  <div class="container rw-wrap">
+    <div class="rw-hero">
+      <span class="rw-live"><i></i><span data-lang="so">TOOS · LIVE</span><span data-lang="en" hidden>LIVE</span><span data-lang="ar" hidden>مباشر</span><span data-lang="sw" hidden>MOJA KWA MOJA</span></span>
+      <h1><span data-lang="so">Digniinta Webiyada — Shabeelle iyo Jubba</span><span data-lang="en" hidden>River Flood Watch — Shabelle &amp; Juba</span><span data-lang="ar" hidden>مراقبة فيضانات الأنهار — شبيلي وجوبا</span><span data-lang="sw" hidden>Ufuatiliaji wa Mafuriko — Shabelle na Juba</span></h1>
+      <p><span data-lang="so">Qulqulka biyaha wabiyada iyo saadaasha 7-da maalmood ee soo socda. Boggu si toos ah ayuu isu cusboonaysiiyaa mar kasta oo la furo.</span><span data-lang="en" hidden>River flow and the outlook for the next 7 days. The page updates itself automatically every time it is opened.</span><span data-lang="ar" hidden>تدفق مياه الأنهار وتوقعات الأيام السبعة القادمة. تتحدث الصفحة تلقائياً في كل مرة تُفتح.</span><span data-lang="sw" hidden>Mtiririko wa mito na utabiri wa siku 7 zijazo. Ukurasa hujisasisha wenyewe kila unapofunguliwa.</span></p>
     </div>
 
-    <h2 class="cs-h2"><span data-lang="so">Waxa aad heli doonto</span><span data-lang="en" hidden>What you will find</span><span data-lang="ar" hidden>ما ستجده</span><span data-lang="sw" hidden>Utakachopata</span></h2>
-    <div class="cs-grid">
-      <div class="cs-feat"><b><span data-lang="so">📍 Goobaha muhiimka ah</span><span data-lang="en" hidden>📍 Key locations</span><span data-lang="ar" hidden>📍 مواقع رئيسية</span><span data-lang="sw" hidden>📍 Maeneo muhimu</span></b><span><span data-lang="so">Beledweyne, Jowhar, Bulo Burte, Luuq, Doolow, Baardheere iyo kuwo kale.</span><span data-lang="en" hidden>Beledweyne, Jowhar, Bulo Burte, Luuq, Dolow, Bardhere and more.</span><span data-lang="ar" hidden>بلدوين، جوهر، بولو بورتي، لوق، دولو، بارديري وغيرها.</span><span data-lang="sw" hidden>Beledweyne, Jowhar, Bulo Burte, Luuq, Dolow, Bardhere na mengineyo.</span></span></div>
-      <div class="cs-feat"><b><span data-lang="so">🚦 Calaamado fudud</span><span data-lang="en" hidden>🚦 Simple signals</span><span data-lang="ar" hidden>🚦 إشارات بسيطة</span><span data-lang="sw" hidden>🚦 Ishara rahisi</span></b><span><span data-lang="so">Cagaar = caadi, jaalle = feejignaan, cas = khatar — si qof kastaa u fahmo.</span><span data-lang="en" hidden>Green = normal, yellow = watch, red = danger — easy for everyone to understand.</span><span data-lang="ar" hidden>أخضر = طبيعي، أصفر = انتباه، أحمر = خطر — سهلة الفهم للجميع.</span><span data-lang="sw" hidden>Kijani = kawaida, njano = tahadhari, nyekundu = hatari — rahisi kwa kila mtu kuelewa.</span></span></div>
-      <div class="cs-feat"><b><span data-lang="so">📈 Saadaasha 7 maalmood</span><span data-lang="en" hidden>📈 7-day outlook</span><span data-lang="ar" hidden>📈 توقعات 7 أيام</span><span data-lang="sw" hidden>📈 Utabiri wa siku 7</span></b><span><span data-lang="so">Saadaasha qulqulka webiyada maalmaha soo socda, oo ku salaysan xog caalami ah oo bilaash ah.</span><span data-lang="en" hidden>A forecast of river flow for the coming days, based on free global data.</span><span data-lang="ar" hidden>توقعات تدفق الأنهار للأيام القادمة استناداً إلى بيانات عالمية مجانية.</span><span data-lang="sw" hidden>Utabiri wa mtiririko wa mito kwa siku zijazo, kwa kutumia takwimu za kimataifa za bure.</span></span></div>
-      <div class="cs-feat"><b><span data-lang="so">🧑‍🌾 Talooyin beeraleyda</span><span data-lang="en" hidden>🧑‍🌾 Farmer advice</span><span data-lang="ar" hidden>🧑‍🌾 نصائح للمزارعين</span><span data-lang="sw" hidden>🧑‍🌾 Ushauri kwa wakulima</span></b><span><span data-lang="so">Heer kasta wuxuu la socdaa talo: goosasho hore, kor u qaadista kaydka, iyo xoolaha meel sare u wareejinta.</span><span data-lang="en" hidden>Each level comes with advice: early harvest, lifting stores and moving livestock to high ground.</span><span data-lang="ar" hidden>كل مستوى مصحوب بنصيحة: الحصاد المبكر، رفع المخزون، ونقل الماشية إلى أماكن مرتفعة.</span><span data-lang="sw" hidden>Kila kiwango kina ushauri: kuvuna mapema, kuinua akiba na kuhamisha mifugo mahali pa juu.</span></span></div>
+    <div class="rw-legendbar">
+      <span><i style="background:#16A34A"></i><span data-lang="so">Caadi</span><span data-lang="en" hidden>Normal</span><span data-lang="ar" hidden>طبيعي</span><span data-lang="sw" hidden>Kawaida</span></span>
+      <span><i style="background:#D97706"></i><span data-lang="so">Feejignaan — ka sarreeya caadiga</span><span data-lang="en" hidden>Watch — above normal</span><span data-lang="ar" hidden>انتباه — فوق المعدل</span><span data-lang="sw" hidden>Tahadhari — juu ya kawaida</span></span>
+      <span><i style="background:#DC2626"></i><span data-lang="so">Khatar — qulqul aad u sarreeya</span><span data-lang="en" hidden>Danger — very high flow</span><span data-lang="ar" hidden>خطر — تدفق مرتفع جداً</span><span data-lang="sw" hidden>Hatari — mtiririko mkubwa sana</span></span>
     </div>
 
-    <div class="cs-notify">
-      <p><span data-lang="so">Ma rabtaa inaad marka ugu horreysa ogaato marka adeeggani shaqeeyo? Nala soo xiriir.</span><span data-lang="en" hidden>Want to know as soon as this service goes live? Get in touch.</span><span data-lang="ar" hidden>هل تريد أن تعرف فور تشغيل هذه الخدمة؟ تواصل معنا.</span><span data-lang="sw" hidden>Ungependa kujua mara huduma hii itakapoanza? Wasiliana nasi.</span></p>
-      <div class="cs-btns">
-        <a class="cs-btn wa" href="https://wa.me/252615475445?text=Beylood%20River%20Watch" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 .5C7.4.5.5 7.4.5 16c0 2.8.7 5.4 2 7.7L.5 31.5l8-2.1a15.4 15.4 0 0 0 7.5 1.9c8.6 0 15.5-6.9 15.5-15.5S24.6.5 16 .5zm7 18.7c-.4-.2-2.3-1.1-2.6-1.3-.3-.1-.6-.2-.9.2-.2.4-.9 1.3-1.1 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.1-2.7-.2-.4 0-.6.2-.8l.5-.6c.2-.2.2-.4.4-.6.1-.3 0-.5 0-.7s-.8-2-1.1-2.7c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.5 3.8 6 5.3.8.4 1.5.6 2 .8.8.3 1.6.2 2.2.1.7-.1 2.3-.9 2.6-1.8.3-.9.3-1.6.2-1.8z"/></svg>WhatsApp</a>
-        <a class="cs-btn em" href="mailto:beyloodofficial@gmail.com?subject=Beylood%20River%20Watch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Email</a>
+    <div id="rwApp" aria-live="polite"><p class="rw-loading">…</p></div>
+
+    <div class="rw-info">
+      <div class="rw-box">
+        <h3><span data-lang="so">Sida loo akhriyo</span><span data-lang="en" hidden>How to read it</span><span data-lang="ar" hidden>كيف تقرأها</span><span data-lang="sw" hidden>Jinsi ya kusoma</span></h3>
+        <ul>
+          <li><span data-lang="so"><b>m³/s</b> waa qaddarka biyaha ee ilbiriqsikii mara wabiga (qulqul), ma aha dhererka biyaha.</span><span data-lang="en" hidden><b>m³/s</b> is the volume of water passing each second (flow), not the water height.</span><span data-lang="ar" hidden><b>م³/ث</b> هو حجم الماء المار كل ثانية (التدفق)، وليس ارتفاع الماء.</span><span data-lang="sw" hidden><b>m³/s</b> ni kiasi cha maji kinachopita kila sekunde (mtiririko), si urefu wa maji.</span></li>
+          <li><span data-lang="so">Xariiqda buluugga ah = 30-kii maalmood ee la soo dhaafay; xariiqda go'go'an = saadaasha.</span><span data-lang="en" hidden>Solid blue line = past 30 days; dashed line = forecast.</span><span data-lang="ar" hidden>الخط الأزرق المتصل = آخر 30 يوماً؛ الخط المتقطع = التوقع.</span><span data-lang="sw" hidden>Mstari wa buluu = siku 30 zilizopita; mstari wa vipande = utabiri.</span></li>
+          <li><span data-lang="so">Xariiqyada jaalaha iyo casaanka waa heerarka feejignaanta iyo khatarta ee goobtaas.</span><span data-lang="en" hidden>The yellow and red lines are that station's watch and danger levels.</span><span data-lang="ar" hidden>الخطان الأصفر والأحمر هما مستويا الانتباه والخطر لتلك المحطة.</span><span data-lang="sw" hidden>Mistari ya njano na nyekundu ni viwango vya tahadhari na hatari vya kituo hicho.</span></li>
+        </ul>
+      </div>
+      <div class="rw-box">
+        <h3><span data-lang="so">Muhiim: ogow xadka xogtan</span><span data-lang="en" hidden>Important: know the limits</span><span data-lang="ar" hidden>مهم: اعرف حدود هذه البيانات</span><span data-lang="sw" hidden>Muhimu: fahamu mipaka ya takwimu hizi</span></h3>
+        <p style="margin:0"><span data-lang="so">Tani waa xog <b>model kombiyuutar</b> (GloFAS) oo qiyaasaysa qulqulka, ma aha cabbirka tooska ah ee qalabka webiga. Heerarka waxaa lagu xisaabiyay taariikhda goob kasta (2000–2025). Model-ku mararka qaar wuu ka gaabin karaa daadad deegaan ah. Had iyo jeer raac heerarka rasmiga ah ee <a href='https://frrims.faoswalim.org/rivers/levels' target='_blank' rel='noopener noreferrer'>FAO SWALIM</a> iyo digniinaha SODMA.</span><span data-lang="en" hidden>This is <b>computer-model</b> data (GloFAS) estimating river flow, not a direct gauge reading. Levels are based on each station's own history (2000–2025). The model can miss local floods. Always follow the official <a href='https://frrims.faoswalim.org/rivers/levels' target='_blank' rel='noopener noreferrer'>FAO SWALIM</a> levels and SODMA alerts.</span><span data-lang="ar" hidden>هذه بيانات <b>نموذج حاسوبي</b> (GloFAS) تقدّر تدفق النهر، وليست قراءة مباشرة لمقياس النهر. تستند المستويات إلى تاريخ كل محطة (2000–2025). وقد يغفل النموذج فيضانات محلية. اتبع دائماً المستويات الرسمية لدى <a href='https://frrims.faoswalim.org/rivers/levels' target='_blank' rel='noopener noreferrer'>FAO SWALIM</a> وتنبيهات SODMA.</span><span data-lang="sw" hidden>Hizi ni takwimu za <b>modeli ya kompyuta</b> (GloFAS) zinazokadiria mtiririko wa mto, si kipimo cha moja kwa moja. Viwango vinatokana na historia ya kila kituo (2000–2025). Modeli inaweza kukosa mafuriko ya eneo. Fuata daima viwango rasmi vya <a href='https://frrims.faoswalim.org/rivers/levels' target='_blank' rel='noopener noreferrer'>FAO SWALIM</a> na tahadhari za SODMA.</span></p>
+      </div>
+      <div class="rw-box">
+        <h3><span data-lang="so">Akhri sidoo kale</span><span data-lang="en" hidden>Read also</span><span data-lang="ar" hidden>اقرأ أيضاً</span><span data-lang="sw" hidden>Soma pia</span></h3>
+        <ul>
+          <li><a href="news-17.html"><span data-lang="so">Xaaladda Shabeelle — Deyr 2026</span><span data-lang="en" hidden>Shabelle update — Deyr 2026</span><span data-lang="ar" hidden>تحديث شبيلي — الدير 2026</span><span data-lang="sw" hidden>Taarifa ya Shabelle — Deyr 2026</span></a></li>
+          <li><a href="news-14.html"><span data-lang="so">Talooyinka daadka ee beeraleyda</span><span data-lang="en" hidden>Flood advice for farmers</span><span data-lang="ar" hidden>نصائح الفيضانات للمزارعين</span><span data-lang="sw" hidden>Ushauri wa mafuriko kwa wakulima</span></a></li>
+          <li><a href="weather.html"><span data-lang="so">Cimilada iyo saadaasha roobka</span><span data-lang="en" hidden>Weather and rain forecast</span><span data-lang="ar" hidden>الطقس وتوقعات الأمطار</span><span data-lang="sw" hidden>Hali ya hewa na utabiri wa mvua</span></a></li>
+        </ul>
       </div>
     </div>
 
-    <p class="cs-now"><span data-lang="so">Inta aad sugayso: la soco heerarka rasmiga ah ee <a href="https://frrims.faoswalim.org/rivers/levels" target="_blank" rel="noopener noreferrer">FAO SWALIM</a>, akhri <a href="news-17.html">xaaladda Shabeelle</a> iyo <a href="news-14.html">talooyinka daadka</a>.</span><span data-lang="en" hidden>Meanwhile: follow the official levels at <a href="https://frrims.faoswalim.org/rivers/levels" target="_blank" rel="noopener noreferrer">FAO SWALIM</a>, and read our <a href="news-17.html">Shabelle update</a> and <a href="news-14.html">flood advice</a>.</span><span data-lang="ar" hidden>في الأثناء: تابع المستويات الرسمية على <a href="https://frrims.faoswalim.org/rivers/levels" target="_blank" rel="noopener noreferrer">FAO SWALIM</a>، واقرأ <a href="news-17.html">تحديث شبيلي</a> و<a href="news-14.html">نصائح الفيضانات</a>.</span><span data-lang="sw" hidden>Kwa sasa: fuatilia viwango rasmi kwenye <a href="https://frrims.faoswalim.org/rivers/levels" target="_blank" rel="noopener noreferrer">FAO SWALIM</a>, na usome <a href="news-17.html">taarifa ya Shabelle</a> na <a href="news-14.html">ushauri wa mafuriko</a>.</span></p>
+    <p class="rw-src"><span data-lang="so">Xogta: <a href='https://open-meteo.com/en/docs/flood-api' target='_blank' rel='noopener noreferrer'>Open-Meteo Flood API</a> · GloFAS, Copernicus Emergency Management Service (CC BY 4.0). Saadaashu waa qiyaas; Beylood mas'uul kama aha go'aannada lagu saleeyo.</span><span data-lang="en" hidden>Data: <a href='https://open-meteo.com/en/docs/flood-api' target='_blank' rel='noopener noreferrer'>Open-Meteo Flood API</a> · GloFAS, Copernicus Emergency Management Service (CC BY 4.0). Forecasts are estimates; Beylood is not responsible for decisions based on them.</span><span data-lang="ar" hidden>البيانات: <a href='https://open-meteo.com/en/docs/flood-api' target='_blank' rel='noopener noreferrer'>Open-Meteo Flood API</a> · GloFAS، خدمة كوبرنيكوس لإدارة الطوارئ (CC BY 4.0). التوقعات تقديرية؛ وبيلود غير مسؤولة عن القرارات المبنية عليها.</span><span data-lang="sw" hidden>Takwimu: <a href='https://open-meteo.com/en/docs/flood-api' target='_blank' rel='noopener noreferrer'>Open-Meteo Flood API</a> · GloFAS, Copernicus Emergency Management Service (CC BY 4.0). Utabiri ni makadirio; Beylood haiwajibiki kwa maamuzi yanayotegemea.</span></p>
   </div>
 </section>
 
@@ -148,6 +170,7 @@
 <script type="module" src="auth.js?v=20260618"></script>
 <script src="analytics-config.js?v=20260618"></script>
 <script src="analytics.js?v=20260618"></script>
+<script src="river-watch.js?v=1" defer></script>
 <script src="hero-bg.js?v=1" defer></script>
 </body>
 </html>
