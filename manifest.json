@@ -1,7 +1,7 @@
 {
   "name": "Beylood — Aqoonta Beeraha",
   "short_name": "Beylood",
-  "description": "Madal aqoonta beeraha ee Geeska Afrika — maqaallo xirfadeed, warar, caawiye AI, iyo akhris offline ah oo ku shaqeeya 4 luqadood (Soomaali, Ingiriis, Carabi, Swahili).",
+  "description": "Madal aqoonta beeraha ee Geeska Afrika — maqaallo xirfadeed, warar, caawiye beereed, iyo akhris offline ah oo ku shaqeeya 4 luqadood (Soomaali, Ingiriis, Carabi, Swahili).",
   "lang": "so",
   "dir": "auto",
   "id": "/?source=pwa",
@@ -64,9 +64,9 @@
   ],
   "shortcuts": [
     {
-      "name": "Waydii Beylood AI",
+      "name": "Waydii Caawiyaha Beylood",
       "short_name": "AI",
-      "description": "Caawiye AI ah oo ka jawaaba su'aalaha beeraha",
+      "description": "Caawiye ka jawaaba su'aalaha beeraha",
       "url": "ask.html?source=pwa-shortcut",
       "icons": [
         {

@@ -20,10 +20,10 @@
       heroEy: 'Madal Beereed',
       heroTitle: 'Laga bilaabo Soomaaliya ilaa dunida — horumarinta beeraha iyada oo loo marayo aqoon iyo hal-abuur.',
       heroSub: "Taageeridda beeraleyda iyadoo la siinayo aqoon beeraha oo lagu kalsoon yahay, hagitaanno ilaalinta dalagga, wararka beeraha, iyo xalal casri ah oo horseeda mustaqbal waara.",
-      ctaPrimary: 'Waydii Beylood AI',
+      ctaPrimary: 'Waydii Caawiyaha Beylood',
       ctaSecondary: 'Daawo waxbarashada',
       stArticles: 'Maqaallo', stResearch: 'Qaybo',
-      stUsers: 'Luqadood', stCountries: 'Caawiye AI',
+      stUsers: 'Luqadood', stCountries: 'Caawiyaha Beylood',
       catEy: 'QAYBAHA AQOONTA', catTitle: 'Qaybaha aqoonta',
       catSub: 'Dooro qaybta ku habboon waxa aad u baahan tahay',
       catCrops: 'Dalagga',
@@ -54,7 +54,7 @@
       catBack: '← Dib ugu noqo qaybaha',
       viewAll: 'Dhammaan eeg →',
       // Chat
-      chatWelcome: 'Salaan! Anigu waxaan ahay Beylood AI. Su\'aal kasta oo ku saabsan beeraha — waydii i waydii.',
+      chatWelcome: 'Salaan! Anigu waxaan ahay Caawiyaha Beylood. Su\'aal kasta oo ku saabsan beeraha — waydii i waydii.',
       chatPlaceholder: 'Halkan ku qor su\'aashaada…',
       chatHint: 'Tani waa AI — fadlan u tixraac khabiir beeraha haddii arrintu ay caafimaadka dhirta saameyn weyn ku leedahay.',
       chatChip1: 'Sidee baan u beerin karaa galleyda xilliga jiilaalka?',
@@ -93,7 +93,7 @@
       ctEy: 'NALA SOO XIDHIIDH', ctTitle: 'Nala soo xidhiidh',
       ctSub: "Su'aalo, taageero ama wadashaqayn — waxaa noo qori kara halkan.",
       fTag: 'Aqoonta Beeraha',
-      fAbout: 'Madal casri ah oo ku saabsan beeraha — wargeyn, waxbarid, iyo caawimaad AI ah.',
+      fAbout: 'Madal casri ah oo ku saabsan beeraha — wargeyn, waxbarid, iyo caawiye beereed.',
       fExplore: 'Sahmin', fCompany: 'Shirkadda',
       fRights: 'Dhammaan xuquuqdu way xifdiyey.',
       fBuilt: 'Aqoonta Beeraha',
@@ -155,10 +155,10 @@
       heroEy: 'Agricultural Platform',
       heroTitle: 'From Somalia to the World — Growing Agriculture Through Knowledge and Innovation.',
       heroSub: 'Empowering farmers with trusted agricultural knowledge, crop protection guidance, farming news, and modern agricultural solutions for a sustainable future.',
-      ctaPrimary: 'Ask Beylood AI',
+      ctaPrimary: 'Ask the Beylood Assistant',
       ctaSecondary: 'Browse education',
       stArticles: 'Articles', stResearch: 'Categories',
-      stUsers: 'Languages', stCountries: 'AI Assistant',
+      stUsers: 'Languages', stCountries: 'Beylood Assistant',
       catEy: 'KNOWLEDGE CATEGORIES', catTitle: 'Knowledge categories',
       catSub: 'Pick the area that matches what you need',
       catCrops: 'Crops',
@@ -189,7 +189,7 @@
       catBack: '← Back to categories',
       viewAll: 'View all →',
       // Chat
-      chatWelcome: "Hello! I'm Beylood AI. Ask me anything about agriculture.",
+      chatWelcome: "Hello! I'm the Beylood Assistant. Ask me anything about agriculture.",
       chatPlaceholder: 'Type your question here…',
       chatHint: 'This is an AI — please consult a local agronomist for serious crop-health issues.',
       chatChip1: 'How do I grow tomatoes in dry climates?',
@@ -228,7 +228,7 @@
       ctEy: 'CONTACT', ctTitle: 'Contact us',
       ctSub: "Questions, support or partnership — we'd love to hear from you.",
       fTag: 'Smart Agriculture Knowledge',
-      fAbout: 'A modern agricultural platform — news, education, and AI-powered guidance.',
+      fAbout: 'A modern agricultural platform — news, education, and a farming assistant.',
       fExplore: 'Explore', fCompany: 'Company',
       fRights: 'All rights reserved.',
       fBuilt: 'Smart Agriculture Knowledge',
@@ -290,10 +290,10 @@
       heroEy: 'منصة زراعية',
       heroTitle: 'من الصومال إلى العالم — تطوير الزراعة من خلال المعرفة والابتكار.',
       heroSub: 'تمكين المزارعين من خلال المعرفة الزراعية الموثوقة، وإرشادات حماية المحاصيل، والأخبار الزراعية، والحلول الحديثة من أجل مستقبل زراعي مستدام.',
-      ctaPrimary: 'اسأل بيلود الذكي',
+      ctaPrimary: 'اسأل مساعد بيلود',
       ctaSecondary: 'تصفح التعليم',
       stArticles: 'مقالات', stResearch: 'فئات',
-      stUsers: 'لغات', stCountries: 'مساعد ذكي',
+      stUsers: 'لغات', stCountries: 'مساعد بيلود',
       catEy: 'فئات المعرفة', catTitle: 'فئات المعرفة',
       catSub: 'اختر المجال الذي يناسب احتياجك',
       catCrops: 'المحاصيل',
@@ -324,7 +324,7 @@
       catBack: '→ العودة إلى الفئات',
       viewAll: '← عرض الكل',
       // Chat
-      chatWelcome: 'مرحباً! أنا بيلود AI. اسألني أي شيء عن الزراعة.',
+      chatWelcome: 'مرحباً! أنا مساعد بيلود. اسألني أي شيء عن الزراعة.',
       chatPlaceholder: 'اكتب سؤالك هنا…',
       chatHint: 'هذا ذكاء اصطناعي — استشر مهندساً زراعياً محلياً في الحالات الخطيرة.',
       chatChip1: 'كيف أزرع الذرة في المناطق الجافة؟',
@@ -363,7 +363,7 @@
       ctEy: 'اتصل بنا', ctTitle: 'اتصل بنا',
       ctSub: 'أسئلة أو دعم أو شراكة — نسعد بسماعك.',
       fTag: 'معرفة الزراعة الذكية',
-      fAbout: 'منصة زراعية حديثة — أخبار، تعليم، ومساعد ذكاء اصطناعي.',
+      fAbout: 'منصة زراعية حديثة — أخبار، تعليم، ومساعد زراعي.',
       fExplore: 'استكشف', fCompany: 'الشركة',
       fRights: 'جميع الحقوق محفوظة.',
       fBuilt: 'معرفة الزراعة الذكية',
@@ -425,10 +425,10 @@
       heroEy: 'Jukwaa la Kilimo',
       heroTitle: 'Kutoka Somalia hadi Ulimwenguni - Kukuza Kilimo Kupitia Maarifa na Ubunifu.',
       heroSub: 'Beylood ni jukwaa la lugha nne linalotoa elimu, habari, utafiti, na usaidizi wa AI kwa wakulima na biashara za kilimo.',
-      ctaPrimary: 'Uliza Beylood AI',
+      ctaPrimary: 'Uliza Msaidizi wa Beylood',
       ctaSecondary: 'Tazama elimu',
       stArticles: 'Makala', stResearch: 'Vikundi',
-      stUsers: 'Lugha', stCountries: 'Msaidizi AI',
+      stUsers: 'Lugha', stCountries: 'Msaidizi wa Beylood',
       catEy: 'VIKUNDI VYA MAARIFA', catTitle: 'Vikundi vya maarifa',
       catSub: 'Chagua eneo linalokufaa',
       catCrops: 'Mazao',
@@ -457,7 +457,7 @@
       artBack: '← Rudi kwenye makala',
       catBack: '← Rudi kwenye vikundi',
       viewAll: 'Tazama zote →',
-      chatWelcome: 'Habari! Mimi ni Beylood AI. Niulize chochote kuhusu kilimo.',
+      chatWelcome: 'Habari! Mimi ni Msaidizi wa Beylood. Niulize chochote kuhusu kilimo.',
       chatPlaceholder: 'Andika swali lako hapa…',
       chatHint: 'Hii ni AI — tafadhali shauriana na mtaalamu wa kilimo kwa masuala makubwa.',
       chatChip1: 'Ninapanda vipi nyanya katika maeneo ya ukame?',
@@ -496,7 +496,7 @@
       ctEy: 'WASILIANA', ctTitle: 'Wasiliana nasi',
       ctSub: 'Maswali, msaada au ushirikiano — tungependa kukusikia.',
       fTag: 'Maarifa ya Kilimo',
-      fAbout: 'Jukwaa la kisasa la kilimo — habari, elimu na mwongozo wa AI.',
+      fAbout: 'Jukwaa la kisasa la kilimo — habari, elimu na msaidizi wa kilimo.',
       fExplore: 'Chunguza', fCompany: 'Kampuni',
       fRights: 'Haki zote zimehifadhiwa.',
       fBuilt: 'Maarifa ya Kilimo Smart',
@@ -656,19 +656,32 @@
         });
         wrap.appendChild(m);
       }
+      // Top utility bar: tagline on the left; search · theme · language on the right
+      const hdr = document.getElementById('siteHeader') || document.querySelector('.site-header');
+      if (hdr && !hdr.querySelector('.topbar')) {
+        const bar = document.createElement('div');
+        bar.className = 'topbar';
+        bar.innerHTML = '<div class="container topbar-inner">' +
+          '<span class="tb-tag"><span aria-hidden="true">🌱</span> <span data-lang="so">Madal Aqoonta Beeraha ee Geeska Afrika</span><span data-lang="en" hidden>Agricultural knowledge for the Horn of Africa</span><span data-lang="ar" hidden>المعرفة الزراعية للقرن الأفريقي</span><span data-lang="sw" hidden>Maarifa ya kilimo kwa Pembe ya Afrika</span></span>' +
+          '<div class="tb-tools"></div></div>';
+        hdr.insertBefore(bar, hdr.firstChild);
+        const tools = bar.querySelector('.tb-tools');
+        const srch = hdr.querySelector('.nav-right .byls-trigger');
+        const theme = document.getElementById('themeBtn');
+        const lwrap = hdr.querySelector('.lang-wrap');
+        if (srch) tools.appendChild(srch);
+        if (theme) tools.appendChild(theme);
+        if (lwrap) tools.appendChild(lwrap);
+      }
+
       // Items that move into the ☰ menu on phones (hidden on desktop via CSS)
       const nl = document.querySelector('.nav-links');
       if (nl && !nl.querySelector('.nav-extra')) {
         const ex = document.createElement('div');
         ex.className = 'nav-extra';
         ex.innerHTML =
-          '<a href="signin.html" class="nav-extra-link"><span data-lang="so">Soo gal / Akoonkaaga</span><span data-lang="en" hidden>Sign in / My account</span><span data-lang="ar" hidden>تسجيل الدخول / حسابي</span><span data-lang="sw" hidden>Ingia / Akaunti yangu</span></a>' +
-          '<button type="button" class="nav-extra-link" id="themeBtnMenu"><span data-lang="so">Habka mugdiga / iftiinka</span><span data-lang="en" hidden>Dark / light mode</span><span data-lang="ar" hidden>الوضع الداكن / الفاتح</span><span data-lang="sw" hidden>Hali ya giza / mwanga</span></button>';
+          '<a href="signin.html" class="nav-extra-link"><span data-lang="so">Soo gal / Akoonkaaga</span><span data-lang="en" hidden>Sign in / My account</span><span data-lang="ar" hidden>تسجيل الدخول / حسابي</span><span data-lang="sw" hidden>Ingia / Akaunti yangu</span></a>';
         nl.appendChild(ex);
-        const tb = ex.querySelector('#themeBtnMenu');
-        tb.addEventListener('click', () => {
-          applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
-        });
       }
     })();
 
@@ -981,8 +994,8 @@
     },
     {
       type: 'service', url: 'ask.html', keywords: 'ai assistant chat caawiye مساعد',
-      title: { so: 'Waydii Beylood AI', en: 'Ask Beylood AI', ar: 'اسأل بَيلود الذكاء الاصطناعي' },
-      desc: { so: 'Caawiye AI ah oo kuu jawaaba su\'aalaha beeraha.', en: 'AI assistant that answers your farming questions.', ar: 'مساعد ذكاء اصطناعي يجيب على أسئلتك الزراعية.' }
+      title: { so: 'Waydii Caawiyaha Beylood', en: 'Ask the Beylood Assistant', ar: 'اسأل بَيلود الذكاء الاصطناعي' },
+      desc: { so: 'Caawiye kuu jawaaba su\'aalaha beeraha.', en: 'An assistant that answers your farming questions.', ar: 'مساعد يجيب على أسئلتك الزراعية.' }
     },
     {
       type: 'service', url: 'categories.html', keywords: 'categories qayb فئات',
@@ -1315,7 +1328,7 @@
     { url: 'beertayda.html',   cat: 'Qalab',    title: { so: 'Beertayda', en: 'My Farm', ar: 'مزرعتي', sw: 'Shamba Langu' } },
     { url: 'calculators.html', cat: 'Qalab',    title: { so: 'Xisaabiyaha Beeraha', en: 'Farm Calculators', ar: 'حاسبات المزرعة', sw: 'Vikokotoo' } },
     { url: 'weather.html',     cat: 'Qalab',    title: { so: 'Cimilada', en: 'Weather', ar: 'الطقس', sw: 'Hali ya Hewa' } },
-    { url: 'ask.html',         cat: 'AI',       title: { so: 'Waydii Beylood AI', en: 'Ask Beylood AI', ar: 'اسأل Beylood AI', sw: 'Uliza Beylood AI' } },
+    { url: 'ask.html',         cat: 'AI',       title: { so: 'Waydii Caawiyaha Beylood', en: 'Ask the Beylood Assistant', ar: 'اسأل مساعد بيلود', sw: 'Uliza Msaidizi wa Beylood' } },
     { url: 'faq.html',         cat: 'FAQ',      title: { so: 'Su\'aalo badanaa la isweydiiyo', en: 'FAQ', ar: 'الأسئلة الشائعة', sw: 'Maswali' } }
   ];
 
@@ -1490,14 +1503,14 @@
   }
 
   function injectIcon() {
-    var right = document.querySelector('.nav-right'); if (!right) return;
-    if (right.querySelector('.byls-trigger')) return;
+    var right = document.querySelector('.topbar .tb-tools') || document.querySelector('.nav-right'); if (!right) return;
+    if (document.querySelector('.byls-trigger')) return;
     var btn = document.createElement('button');
     btn.type = 'button'; btn.className = 'lang-btn byls-trigger byls-icon-btn';
     btn.setAttribute('aria-label', t(UI.lbl)); btn.title = t(UI.lbl);
     btn.innerHTML = SEARCH_SVG;
     var themeBtn = document.getElementById('themeBtn');
-    if (themeBtn) right.insertBefore(btn, themeBtn); else right.insertBefore(btn, right.firstChild);
+    if (themeBtn && themeBtn.parentNode === right) right.insertBefore(btn, themeBtn); else right.insertBefore(btn, right.firstChild);
     btn.addEventListener('click', open);
     buildIndex(); // warm the index in the background
   }

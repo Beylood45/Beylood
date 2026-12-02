@@ -48,7 +48,7 @@ App-ka rasmiga ah ee **Beylood** wuxuu ku shaqeeyaa Windows 10 iyo Windows 11. W
    - `Beylood.msixbundle`
    - `Beylood.classic.appxbundle`
    - Faylasha tijaabada (`install.ps1`)
-6. **Tijaabi PC-gaaga:** zip-ka fur oo raac `readme`-ga (install.ps1). Hubi in login-ka, Beertayda, AI-ga iyo afarta luqadood ay shaqaynayaan.
+6. **Tijaabi PC-gaaga:** zip-ka fur oo raac `readme`-ga (install.ps1). Hubi in login-ka, Beertayda, Caawiyaha Beylood iyo afarta luqadood ay shaqaynayaan.
 
 ## Tallaabada 4: Sawirrada shaashadda (screenshots)
 
@@ -59,7 +59,7 @@ Store-ku wuxuu u baahan yahay **ugu yaraan 1 sawir**. Waxaa lagula talinayaa 4 i
 3. Bogagga lagula talinayo:
    - Bogga hore
    - Beertayda
-   - Waydii AI
+   - Waydii Caawiyaha Beylood
    - Cimilada
    - Xisaabiyeyaasha
    - Maqaal (tusaale yaanyada)
@@ -77,7 +77,7 @@ Store-ku wuxuu u baahan yahay **ugu yaraan 1 sawir**. Waxaa lagula talinayaa 4 i
    - Support contact: `https://beylood.com/contact.html`
 3. **Age ratings (IARC questionnaire)**: si daacad ah uga jawaab. Jawaabaha la filayo:
    - App-ku waa **waxbarasho**. Rabshad, khamaar, iyo wax galmo ah ma leh.
-   - **Isticmaalayaashu way is-diiwaangelin karaan** (akoon), waxayna isticmaali karaan **caawiye AI ah**.
+   - **Isticmaalayaashu way is-diiwaangelin karaan** (akoon), waxayna isticmaali karaan **Caawiyaha Beylood** (caawiye su'aalaha ka jawaaba).
    - Isticmaalayaashu **iskama wada xiriiraan** gudaha app-ka, waxna dadweynaha uma daabacaan. Marketplace-ku wali waa "Dhawaan".
    - Goobta (location): kaliya haddii isticmaaluhu u oggolaado bogga Cimilada.
 4. **Packages**: soo geli **labadaba**, `Beylood.msixbundle` iyo `Beylood.classic.appxbundle`.
@@ -108,13 +108,13 @@ Store-ku wuxuu u baahan yahay **ugu yaraan 1 sawir**. Waxaa lagula talinayaa 4 i
 
 **Product name:** Beylood
 
-**Short description:** Farming knowledge for the Horn of Africa: expert guides, an AI farm assistant, weather, calculators, and offline reading in 4 languages.
+**Short description:** Farming knowledge for the Horn of Africa: expert guides, a farm assistant, weather, calculators, and offline reading in 4 languages.
 
 **Description:**
 Beylood is a free agriculture knowledge platform built for farmers, herders and students in Somalia and the Horn of Africa.
 
 • 100+ practical guides on crops, irrigation, soil, livestock, pests and diseases, reviewed for accuracy
-• Beylood AI assistant: ask farming questions in Somali, English, Arabic or Swahili
+• Beylood Assistant: ask farming questions in Somali, English, Arabic or Swahili
 • Beertayda (My Farm): plan your fields, crops and seasons
 • Farm calculators: seed, fertilizer, water and profit
 • Weather and a seasonal crop calendar for Gu' and Deyr
@@ -124,7 +124,7 @@ Beylood is a free agriculture knowledge platform built for farmers, herders and 
 
 **Features (one per line):**
 4 languages: Somali, English, Arabic, Swahili
-AI farm assistant
+Farm assistant (Beylood Assistant)
 100+ farming guides
 Farm calculators
 Weather and crop calendar
@@ -134,13 +134,13 @@ Offline reading
 
 ## Af-Soomaali
 
-**Short description:** Aqoonta beeraha ee Geeska Afrika: hagayaal xirfadeed, caawiye AI, cimilada, xisaabiyeyaal iyo akhris offline ah oo ku jira 4 luqadood.
+**Short description:** Aqoonta beeraha ee Geeska Afrika: hagayaal xirfadeed, Caawiyaha Beylood, cimilada, xisaabiyeyaal iyo akhris offline ah oo ku jira 4 luqadood.
 
 **Description:**
 Beylood waa madal aqoonta beeraha oo bilaash ah, loogu talagalay beeralayda, xoolo-dhaqatada iyo ardayda Soomaaliya iyo Geeska Afrika.
 
 • In ka badan 100 hage oo ku saabsan dalagyada, waraabinta, ciidda, xoolaha, cayayaanka iyo cudurrada, oo xogtooda la hubiyay
-• Caawiyaha Beylood AI: su'aalaha beeraha ku weydii Af-Soomaali, Ingiriisi, Carabi ama Sawaaxili
+• Caawiyaha Beylood: su'aalaha beeraha ku weydii Af-Soomaali, Ingiriisi, Carabi ama Sawaaxili
 • Beertayda: qorshee beertaada, dalagyada iyo xilliyada
 • Xisaabiyeyaal: abuurka, bacriminta, biyaha iyo faa'iidada
 • Cimilada iyo jadwalka dalagyada ee Gu' iyo Deyr
@@ -149,13 +149,13 @@ Beylood waa madal aqoonta beeraha oo bilaash ah, loogu talagalay beeralayda, xoo
 
 ## العربية
 
-**الوصف القصير:** المعرفة الزراعية للقرن الأفريقي: أدلة متخصصة، ومساعد زراعي بالذكاء الاصطناعي، والطقس، وحاسبات، وقراءة دون اتصال بأربع لغات.
+**الوصف القصير:** المعرفة الزراعية للقرن الأفريقي: أدلة متخصصة، ومساعد بيلود الزراعي، والطقس، وحاسبات، وقراءة دون اتصال بأربع لغات.
 
 **الوصف:**
 بيلود منصة معرفة زراعية مجانية للمزارعين ومربي الماشية والطلاب في الصومال والقرن الأفريقي.
 
 • أكثر من 100 دليل عملي عن المحاصيل والري والتربة والماشية والآفات والأمراض، مع مراجعة دقتها
-• مساعد بيلود الذكي: اسأل بالصومالية أو الإنجليزية أو العربية أو السواحيلية
+• مساعد بيلود: اسأل بالصومالية أو الإنجليزية أو العربية أو السواحيلية
 • مزرعتي (Beertayda): خطّط لحقولك ومحاصيلك ومواسمك
 • حاسبات للبذور والأسمدة والمياه والأرباح
 • الطقس وتقويم المحاصيل لموسمي الغو والدير
@@ -164,13 +164,13 @@ Beylood waa madal aqoonta beeraha oo bilaash ah, loogu talagalay beeralayda, xoo
 
 ## Kiswahili
 
-**Maelezo mafupi:** Maarifa ya kilimo kwa Pembe ya Afrika: miongozo ya kitaalamu, msaidizi wa AI wa kilimo, hali ya hewa, vikokotoo, na kusoma nje ya mtandao kwa lugha 4.
+**Maelezo mafupi:** Maarifa ya kilimo kwa Pembe ya Afrika: miongozo ya kitaalamu, Msaidizi wa Beylood, hali ya hewa, vikokotoo, na kusoma nje ya mtandao kwa lugha 4.
 
 **Maelezo:**
 Beylood ni jukwaa la bure la maarifa ya kilimo kwa wakulima, wafugaji na wanafunzi nchini Somalia na Pembe ya Afrika.
 
 • Zaidi ya miongozo 100 ya vitendo kuhusu mazao, umwagiliaji, udongo, mifugo, wadudu na magonjwa, iliyokaguliwa kwa usahihi
-• Msaidizi wa AI wa Beylood: uliza kwa Kisomali, Kiingereza, Kiarabu au Kiswahili
+• Msaidizi wa Beylood: uliza kwa Kisomali, Kiingereza, Kiarabu au Kiswahili
 • Beertayda (Shamba Langu): panga mashamba, mazao na misimu yako
 • Vikokotoo vya mbegu, mbolea, maji na faida
 • Hali ya hewa na kalenda ya mazao ya misimu ya Gu' na Deyr

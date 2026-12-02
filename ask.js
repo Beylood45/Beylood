@@ -159,7 +159,7 @@ import {
       .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1: $2') // [text](url) -> text: url
       .replace(/^[-•] /gm, '• ')            // normalize bullets
       .trim();
-    var footer = '\n\n— Beylood AI · https://beylood.com/ask.html';
+    var footer = '\n\n— Caawiyaha Beylood · https://beylood.com/ask.html';
     var msg = clean + footer;
     // WhatsApp message length limit ~65k; we cap to 1500 for nicer sharing
     if (msg.length > 1500) msg = msg.slice(0, 1490) + '…' + footer;

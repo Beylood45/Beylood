@@ -88,7 +88,7 @@ Diyaari kuwan (Soomaali + Ingiriisi wanaagsan):
 
 - **Magaca app-ka:** Beylood — Aqoonta Beeraha
 - **Sharraxaad gaaban** (80 xaraf): _"Aqoonta beeraha, warar, caawiye AI iyo qalab beereed — 4 luqadood."_
-- **Sharraxaad dheer:** isticmaal tan manifest-ka + tus: maqaallo 100+, Waydii Beylood AI, Jadwalka Beeritaanka, Beertayda, Xisaabiyaha, Cimilada, akhris offline.
+- **Sharraxaad dheer:** isticmaal tan manifest-ka + tus: maqaallo 100+, Waydii Caawiyaha Beylood, Jadwalka Beeritaanka, Beertayda, Xisaabiyaha, Cimilada, akhris offline.
 - **Icon 512×512** (waa ku jira: `assets/icon-512.png`)
 - **Feature graphic 1024×500** (Android — waa in la sameeyaa)
 - **Screenshots:**
