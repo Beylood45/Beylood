@@ -4579,3 +4579,13 @@ html:not(.auth-member) .only-member { display: none !important; }
   .tb-tools #langBtn { padding: 0 9px !important; }
 }
 @media (max-width: 370px) { .tb-tag > span[aria-hidden="true"] { display: none; } }
+
+/* Footer with 4 columns (Brand · Sahmin · Dhawaan · Shirkadda) */
+.footer-grid:has(> div:nth-child(4)) { grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px; }
+@media (max-width: 960px) {
+  .footer-grid:has(> div:nth-child(4)) { grid-template-columns: 1fr 1fr 1fr; gap: 32px; }
+  .footer-grid:has(> div:nth-child(4)) > div:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 560px) {
+  .footer-grid:has(> div:nth-child(4)) { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
+}
