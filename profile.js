@@ -458,10 +458,10 @@ function wireDelete(user) {
   btn.dataset.wired = '1';
   btn.addEventListener('click', async () => {
     const ok = window.confirm(tr({
-      so: 'Ma hubtaa inaad tirtirto akoonkaaga? Profile-kaaga, maqaallada aad kaydisay iyo wada-sheekaysiga AI waa la tirtiri doonaa. Tan dib looma celin karo.',
-      en: 'Are you sure you want to delete your account? Your profile, saved articles and AI chats will be deleted. This cannot be undone.',
-      ar: 'هل أنت متأكد من حذف حسابك؟ سيتم حذف ملفك الشخصي ومقالاتك المحفوظة ومحادثات الذكاء الاصطناعي. لا يمكن التراجع عن ذلك.',
-      sw: 'Una uhakika unataka kufuta akaunti yako? Wasifu wako, makala ulizohifadhi na mazungumzo ya AI yatafutwa. Hili haliwezi kutenduliwa.'
+      so: 'Ma hubtaa inaad tirtirto akoonkaaga? Profile-kaaga, maqaallada aad kaydisay iyo wada-sheekaysiga Caawiyaha Beylood waa la tirtiri doonaa. Tan dib looma celin karo.',
+      en: 'Are you sure you want to delete your account? Your profile, saved articles and Beylood Assistant chats will be deleted. This cannot be undone.',
+      ar: 'هل أنت متأكد من حذف حسابك؟ سيتم حذف ملفك الشخصي ومقالاتك المحفوظة ومحادثات مساعد بيلود. لا يمكن التراجع عن ذلك.',
+      sw: 'Una uhakika unataka kufuta akaunti yako? Wasifu wako, makala ulizohifadhi na mazungumzo ya Msaidizi wa Beylood yatafutwa. Hili haliwezi kutenduliwa.'
     }));
     if (!ok) return;
     btn.disabled = true;

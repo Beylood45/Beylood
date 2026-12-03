@@ -4569,3 +4569,13 @@ html:not(.auth-member) .only-member { display: none !important; }
   .nav-right > .btn-ask span { display: none !important; }
   .nav-right > .btn-ask { width: 34px !important; padding: 0 !important; }
 }
+
+/* Top-bar slogan: show the full line on phones too (same as desktop) */
+@media (max-width: 640px) {
+  .topbar-inner { padding-inline: 14px !important; gap: 8px !important; }
+  .tb-tools { gap: 4px !important; }
+  .tb-tag { font-size: 11px !important; letter-spacing: -.1px; }
+  .tb-tools #langBtn svg { display: none !important; }
+  .tb-tools #langBtn { padding: 0 9px !important; }
+}
+@media (max-width: 370px) { .tb-tag > span[aria-hidden="true"] { display: none; } }

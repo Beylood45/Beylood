@@ -38,7 +38,7 @@
       catSoilDesc: 'Daawaynta, shidaalka iyo nashqada carrada.',
       catPest: 'Cudurrada & Cayayaanka',
       catPestDesc: 'Aqoonsiga iyo daawaynta cudurrada dalagga.',
-      askEy: 'AI CASRI AH',
+      askEy: 'CAAWIYAHA BEYLOOD',
       askTitle: 'Waydii Beylood — wax kasta oo ku saabsan beeraha, oo ku qoran luuqaddaada',
       askSub: "Su'aalo ku qor Soomaali, Ingiriis ama Carabi — waxaad helaysaa jawaab dhaqso ah, oo ku saleysan xog cilmi ah.",
       askCta: 'Hadda bilow',
@@ -56,7 +56,7 @@
       // Chat
       chatWelcome: 'Salaan! Anigu waxaan ahay Caawiyaha Beylood. Su\'aal kasta oo ku saabsan beeraha — waydii i waydii.',
       chatPlaceholder: 'Halkan ku qor su\'aashaada…',
-      chatHint: 'Tani waa AI — fadlan u tixraac khabiir beeraha haddii arrintu ay caafimaadka dhirta saameyn weyn ku leedahay.',
+      chatHint: 'Caawiyaha Beylood wuxuu bixiyaa talo guud — fadlan u tixraac khabiir beeraha haddii arrintu ay caafimaadka dhirta saameyn weyn ku leedahay.',
       chatChip1: 'Sidee baan u beerin karaa galleyda xilliga jiilaalka?',
       chatChip2: 'Maxaa daawo u ah cudurka caleenta yaanyada?',
       chatChip3: 'Sidee biyaha si hufan loogu isticmaalaa beerta?',
@@ -173,7 +173,7 @@
       catSoilDesc: 'Treatment, fertilization, and soil structure.',
       catPest: 'Pests & Disease',
       catPestDesc: 'Identify and treat crop diseases and pests.',
-      askEy: 'MODERN AI',
+      askEy: 'BEYLOOD ASSISTANT',
       askTitle: 'Ask Beylood — anything about agriculture, in your language',
       askSub: 'Type questions in Somali, English or Arabic — get fast, science-based answers.',
       askCta: 'Start now',
@@ -191,7 +191,7 @@
       // Chat
       chatWelcome: "Hello! I'm the Beylood Assistant. Ask me anything about agriculture.",
       chatPlaceholder: 'Type your question here…',
-      chatHint: 'This is an AI — please consult a local agronomist for serious crop-health issues.',
+      chatHint: 'The Beylood Assistant gives general advice — please consult a local agronomist for serious crop-health issues.',
       chatChip1: 'How do I grow tomatoes in dry climates?',
       chatChip2: 'What is the best fertilizer for sorghum?',
       chatChip3: 'How do I detect crop diseases early?',
@@ -308,7 +308,7 @@
       catSoilDesc: 'المعالجة والتسميد وبنية التربة.',
       catPest: 'الآفات والأمراض',
       catPestDesc: 'تشخيص ومعالجة أمراض المحاصيل والآفات.',
-      askEy: 'ذكاء اصطناعي حديث',
+      askEy: 'مساعد بيلود',
       askTitle: 'اسأل بيلود — أي شيء عن الزراعة، بلغتك',
       askSub: 'اكتب أسئلتك بالصومالية أو الإنجليزية أو العربية — احصل على إجابات سريعة ومبنية على العلم.',
       askCta: 'ابدأ الآن',
@@ -326,7 +326,7 @@
       // Chat
       chatWelcome: 'مرحباً! أنا مساعد بيلود. اسألني أي شيء عن الزراعة.',
       chatPlaceholder: 'اكتب سؤالك هنا…',
-      chatHint: 'هذا ذكاء اصطناعي — استشر مهندساً زراعياً محلياً في الحالات الخطيرة.',
+      chatHint: 'مساعد بيلود يقدّم نصائح عامة — استشر مهندساً زراعياً محلياً في الحالات الخطيرة.',
       chatChip1: 'كيف أزرع الذرة في المناطق الجافة؟',
       chatChip2: 'ما هو أفضل سماد للخضروات؟',
       chatChip3: 'كيف أعالج أمراض النباتات؟',
@@ -443,7 +443,7 @@
       catSoilDesc: 'Matibabu, mbolea, na muundo wa udongo.',
       catPest: 'Wadudu na Magonjwa',
       catPestDesc: 'Tambua na tibu magonjwa na wadudu wa mazao.',
-      askEy: 'AI YA KISASA',
+      askEy: 'MSAIDIZI WA BEYLOOD',
       askTitle: 'Uliza Beylood — chochote kuhusu kilimo, kwa lugha yako',
       askSub: 'Andika maswali kwa Kisomali, Kiingereza, Kiarabu au Kiswahili — pata majibu ya haraka yenye msingi wa sayansi.',
       askCta: 'Anza sasa',
@@ -459,7 +459,7 @@
       viewAll: 'Tazama zote →',
       chatWelcome: 'Habari! Mimi ni Msaidizi wa Beylood. Niulize chochote kuhusu kilimo.',
       chatPlaceholder: 'Andika swali lako hapa…',
-      chatHint: 'Hii ni AI — tafadhali shauriana na mtaalamu wa kilimo kwa masuala makubwa.',
+      chatHint: 'Msaidizi wa Beylood hutoa ushauri wa jumla — tafadhali shauriana na mtaalamu wa kilimo kwa masuala makubwa.',
       chatChip1: 'Ninapanda vipi nyanya katika maeneo ya ukame?',
       chatChip2: 'Ni mbolea gani bora kwa mtama?',
       chatChip3: 'Nigundue vipi magonjwa ya mazao mapema?',
@@ -662,7 +662,7 @@
         const bar = document.createElement('div');
         bar.className = 'topbar';
         bar.innerHTML = '<div class="container topbar-inner">' +
-          '<span class="tb-tag"><span aria-hidden="true">🌱</span> <span data-lang="so">Madal Aqoonta Beeraha ee Geeska Afrika</span><span data-lang="en" hidden>Agricultural knowledge for the Horn of Africa</span><span data-lang="ar" hidden>المعرفة الزراعية للقرن الأفريقي</span><span data-lang="sw" hidden>Maarifa ya kilimo kwa Pembe ya Afrika</span></span>' +
+          '<span class="tb-tag"><span aria-hidden="true">🌱</span> <span data-lang="so">Aqoon beereed, mustaqbal barwaaqo</span><span data-lang="en" hidden>Farm knowledge, a thriving future</span><span data-lang="ar" hidden>معرفة زراعية، مستقبل مزدهر</span><span data-lang="sw" hidden>Maarifa ya kilimo, kesho yenye neema</span></span>' +
           '<div class="tb-tools"></div></div>';
         hdr.insertBefore(bar, hdr.firstChild);
         const tools = bar.querySelector('.tb-tools');
@@ -1329,7 +1329,7 @@
     { url: 'beertayda.html',   cat: 'Qalab',    title: { so: 'Beertayda', en: 'My Farm', ar: 'مزرعتي', sw: 'Shamba Langu' } },
     { url: 'calculators.html', cat: 'Qalab',    title: { so: 'Xisaabiyaha Beeraha', en: 'Farm Calculators', ar: 'حاسبات المزرعة', sw: 'Vikokotoo' } },
     { url: 'weather.html',     cat: 'Qalab',    title: { so: 'Cimilada', en: 'Weather', ar: 'الطقس', sw: 'Hali ya Hewa' } },
-    { url: 'ask.html',         cat: 'AI',       title: { so: 'Waydii Caawiyaha Beylood', en: 'Ask the Beylood Assistant', ar: 'اسأل مساعد بيلود', sw: 'Uliza Msaidizi wa Beylood' } },
+    { url: 'ask.html',         cat: 'Caawiye', title: { so: 'Waydii Caawiyaha Beylood', en: 'Ask the Beylood Assistant', ar: 'اسأل مساعد بيلود', sw: 'Uliza Msaidizi wa Beylood' } },
     { url: 'faq.html',         cat: 'FAQ',      title: { so: 'Su\'aalo badanaa la isweydiiyo', en: 'FAQ', ar: 'الأسئلة الشائعة', sw: 'Maswali' } }
   ];
 

@@ -491,7 +491,7 @@ import {
     lastSlug = null;
     addMessage('bot',
       '**Soo dhawow Beylood!** 🌱\n\n' +
-      'Anigu waxaan ahay caawiyahaaga AI ee beeraha, xoolaha, iyo cudurrada dalagga. Su\'aal kasta i waydii.\n\n' +
+      'Anigu waxaan ahay Caawiyaha Beylood — caawiyahaaga beeraha, xoolaha, iyo cudurrada dalagga. Su\'aal kasta i waydii.\n\n' +
       '**Tusaalooyin:**\n' +
       '- Sidee loo beero galleyda?\n' +
       '- Maxaa daawo u ah whiteflies-ka?\n' +
