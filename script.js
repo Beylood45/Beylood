@@ -662,7 +662,7 @@
         const bar = document.createElement('div');
         bar.className = 'topbar';
         bar.innerHTML = '<div class="container topbar-inner">' +
-          '<span class="tb-tag"><span aria-hidden="true">🌱</span> <span data-lang="so">Aqoon beereed, mustaqbal barwaaqo</span><span data-lang="en" hidden>Farm knowledge, a thriving future</span><span data-lang="ar" hidden>معرفة زراعية، مستقبل مزدهر</span><span data-lang="sw" hidden>Maarifa ya kilimo, kesho yenye neema</span></span>' +
+          '<span class="tb-tag"><span aria-hidden="true">🌱</span> <span data-lang="so">Aqoon beereed, mustaqbal barwaaqo</span><span data-lang="en" hidden>Grow today, feed tomorrow</span><span data-lang="ar" hidden>معرفة زراعية، مستقبل مزدهر</span><span data-lang="sw" hidden>Maarifa ya kilimo, kesho yenye neema</span></span>' +
           '<div class="tb-tools"></div></div>';
         hdr.insertBefore(bar, hdr.firstChild);
         const tools = bar.querySelector('.tb-tools');
