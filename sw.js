@@ -12,7 +12,7 @@
      • Background Sync queue (IndexedDB) for pending requests
    Bump VERSION to ship an update (clients are notified).
    ============================================================ */
-const VERSION    = 'v54-20261203';
+const VERSION    = 'v55-20261207';
 const SHELL      = 'beylood-shell-' + VERSION;
 const STATIC     = 'beylood-static-' + VERSION;   // css / js (SWR)
 const IMAGES     = 'beylood-img-' + VERSION;       // images / fonts (cache-first)
@@ -25,7 +25,7 @@ const KEEP = [SHELL, STATIC, IMAGES, PAGES, SAVED];
 
 // App shell precached on install.
 const PRECACHE = [
-  './', 'index.html', 'offline.html',
+  './', 'index.html', 'offline.html', 'offline.js',
   'articles.html', 'categories.html', 'news.html', 'about.html', 'contact.html', 'ask.html',
   'weather.html', 'calculators.html', 'calendar.html', 'beertayda.html', 'faq.html', 'article-gap-guide.html',
   'style.css', 'script.js', 'cover-images.js', 'ask.css', 'ask.js', 'chatbot-knowledge.js',

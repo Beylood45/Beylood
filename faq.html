@@ -54,8 +54,10 @@
     .faq-q { width: 100%; text-align: start; cursor: pointer; border: 0; background: transparent; padding: 18px 20px; font: inherit; font-size: 16px; font-weight: 700; color: var(--navy-900, #0F3F7E); display: flex; justify-content: space-between; align-items: center; gap: 12px; }
     .faq-q .faq-ic { flex: 0 0 auto; transition: transform .2s ease; color: var(--green-300, #3BA935); font-size: 22px; }
     .faq-item.open .faq-q .faq-ic { transform: rotate(45deg); }
-    .faq-a { max-height: 0; overflow: hidden; transition: max-height .25s ease; }
-    .faq-item.open .faq-a { max-height: 500px; }
+    .faq-q::after { display: none !important; }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease; padding: 0 !important; border-top: 0 !important; }
+    .faq-item.open .faq-a { max-height: 1200px; }
+    .faq-item.open { border-color: var(--green-300, #3BA935); }
     .faq-a p { margin: 0; padding: 0 20px 18px; font-size: 15px; line-height: 1.7; color: var(--gray-700, #374151); }
     html[data-theme="dark"] .faq-item { background: #111827; border-color: #374151; }
     html[data-theme="dark"] .faq-a p { color: #cbd5e1; }
@@ -223,12 +225,7 @@
   </div>
 </footer>
 
-<script>
-  document.querySelectorAll('.faq-q').forEach(function (b) {
-    b.addEventListener('click', function () { b.closest('.faq-item').classList.toggle('open'); });
-  });
-</script>
-<script src="script.js?v=20261203b"></script>
+<script src="script.js?v=20261207"></script>
 <script type="module" src="auth.js?v=20261202"></script>
 <script src="analytics-config.js?v=20260618"></script>
 <script src="analytics.js?v=20260618"></script>

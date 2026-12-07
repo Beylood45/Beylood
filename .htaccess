@@ -39,6 +39,11 @@ DirectoryIndex index.html
   RewriteRule ^firebase\.json$ - [F,L]
   RewriteRule ^vercel\.json$ - [F,L]
   RewriteRule ^package(-lock)?\.json$ - [F,L]
+  # Any hidden file/folder (.claude/, .env…) except .well-known/ (needed for the app)
+  RewriteRule (^|/)\.(?!well-known/) - [F,L]
+  # Server/dev source folders and stray temp files — not part of the website
+  RewriteRule ^(api|worker|__pycache__|node_modules)(/|$) - [F,L]
+  RewriteRule ^sed[A-Za-z0-9]{6}$ - [F,L]
 </IfModule>
 
 # ---- Block obvious source files from the web ----

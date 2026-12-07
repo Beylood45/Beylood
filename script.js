@@ -1513,7 +1513,12 @@
     var themeBtn = document.getElementById('themeBtn');
     if (themeBtn && themeBtn.parentNode === right) right.insertBefore(btn, themeBtn); else right.insertBefore(btn, right.firstChild);
     btn.addEventListener('click', open);
-    buildIndex(); // warm the index in the background
+    // Build the search index only when the visitor shows intent to search
+    // (hover / focus / touch), not on every page load — saves ~120 KB of data per page.
+    var warm = function () { buildIndex(); };
+    ['pointerenter', 'focus', 'touchstart'].forEach(function (ev) {
+      btn.addEventListener(ev, warm, { once: true, passive: true });
+    });
   }
 
   document.addEventListener('keydown', function (e) {
@@ -1522,4 +1527,25 @@
 
   if (document.readyState !== 'loading') injectIcon();
   else document.addEventListener('DOMContentLoaded', injectIcon);
+})();
+
+/* ---------- Small page helpers (kept here so the CSP needs no inline code) ---------- */
+(function () {
+  function init() {
+    // FAQ accordion (faq.html): open / close an answer
+    document.querySelectorAll('.faq-item > .faq-q').forEach(function (b) {
+      if (b.dataset.faqReady) return; b.dataset.faqReady = '1';
+      b.setAttribute('aria-expanded', 'false');
+      b.addEventListener('click', function () {
+        var open = b.closest('.faq-item').classList.toggle('open');
+        b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    });
+    // "Reload" buttons (dashboard / profile slow-connection notice)
+    document.querySelectorAll('[data-reload]').forEach(function (b) {
+      if (b.dataset.reloadReady) return; b.dataset.reloadReady = '1';
+      b.addEventListener('click', function () { location.reload(); });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

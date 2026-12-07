@@ -46,3 +46,9 @@ desktop.ini
 *.bak
 *.orig
 *.tmp
+
+# --- Local tool / temp files (not part of the website) ---
+.claude/
+__pycache__/
+*.pyc
+/sed[A-Za-z0-9][A-Za-z0-9][A-Za-z0-9][A-Za-z0-9][A-Za-z0-9][A-Za-z0-9]

@@ -56,7 +56,7 @@
       <span class="langline" dir="rtl">أنت غير متصل. الصفحات التي زرتها وحفظتها ما زالت متاحة.</span>
       <span class="langline">Hauna intaneti. Kurasa ulizotembelea na kuhifadhi zinapatikana.</span>
     </p>
-    <a class="btn" href="index.html" onclick="location.reload();return false;">Isku day mar kale · Retry</a>
+    <a class="btn" id="retryBtn" href="index.html">Isku day mar kale · Retry</a>
 
     <section class="saved" id="savedSection" hidden>
       <h2>Maqaallada aad kaydisay · Saved articles</h2>
@@ -70,23 +70,6 @@
     </div>
   </main>
 
-  <script>
-    (function () {
-      var list, section = document.getElementById('savedSection');
-      try { list = JSON.parse(localStorage.getItem('beylood_saved_articles') || '[]'); } catch (e) { list = []; }
-      var ul = document.getElementById('savedList');
-      if (list && list.length) {
-        section.hidden = false;
-        list.slice(0, 30).forEach(function (a) {
-          var li = document.createElement('li');
-          var link = document.createElement('a');
-          link.href = a.url;
-          link.textContent = a.title || a.url;
-          li.appendChild(link);
-          ul.appendChild(li);
-        });
-      }
-    })();
-  </script>
+  <script src="offline.js?v=20261207"></script>
 </body>
 </html>
