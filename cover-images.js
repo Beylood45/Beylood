@@ -53,6 +53,13 @@
     'cover-aphids':                   { file: null,                   topic: { so: "Aphids",           en: "Aphids",            ar: "حشرات المن",         sw: "Vidukari" } },
     'cover-whiteflies':               { file: 'whiteflies.webp',               topic: { so: "Duqsiyaha Caddaan",en: "Whiteflies",        ar: "الذبابة البيضاء",    sw: "Inzi weupe" } },
     'cover-fall-armyworm':            { file: 'fall-armyworm.webp',            topic: { so: "Diirka Galleyda",  en: "Fall Armyworm",     ar: "دودة الذرة",         sw: "Viwavi" } },
+    'cover-desert-locust':            { file: 'desert-locust.svg', topic: { so: "Ayaxa Saxaraha", en: "Desert Locust", ar: "الجراد الصحراوي", sw: "Nzige wa Jangwani" } },
+    'cover-tuta-absoluta':            { file: 'tuta-absoluta.svg', topic: { so: "Diirka Caleemaha Yaanyada", en: "Tuta Absoluta", ar: "توتا أبسولوتا", sw: "Mchimba Majani ya Nyanya" } },
+    'cover-fruit-fly':                { file: 'fruit-fly.svg', topic: { so: "Duqsiga Midhaha", en: "Fruit Flies", ar: "ذباب الفاكهة", sw: "Inzi wa Matunda" } },
+    'cover-striga':                   { file: 'striga.svg', topic: { so: "Haramaha Striga", en: "Striga (Witchweed)", ar: "الستريغا", sw: "Kiduha" } },
+    'cover-bacterial-wilt':           { file: 'bacterial-wilt.svg', topic: { so: "Engegga Bakteeriyada", en: "Bacterial Wilt", ar: "الذبول البكتيري", sw: "Mnyauko Bakteria" } },
+    'cover-ppr':                      { file: 'ppr.svg', topic: { so: "Daacuunka Adhiga (PPR)", en: "PPR (Goat Plague)", ar: "طاعون المجترات الصغيرة", sw: "Sotoka ya Mbuzi na Kondoo" } },
+    'cover-rift-valley-fever':        { file: 'rift-valley-fever.svg', topic: { so: "Qandhada Rift Valley", en: "Rift Valley Fever", ar: "حمى الوادي المتصدع", sw: "Homa ya Bonde la Ufa" } },
 
     // ---------- Diseases ----------
     'cover-early-blight':             { file: 'early-blight.webp',             topic: { so: "Caleemo Cudur",    en: "Early Blight",      ar: "اللفحة المبكرة",    sw: "Baka Mapema" } },
@@ -129,6 +136,8 @@
     'cover-news-17':                  { file: 'news-17.svg', topic: { so: "Digniin Webiyada", en: "River Flood Watch", ar: "مراقبة فيضانات الأنهار", sw: "Tahadhari ya Mito" } },
     'cover-news-18':                  { file: 'news-18.svg', topic: { so: "Xaaladda Gaajada", en: "Hunger Outlook", ar: "توقعات الجوع", sw: "Hali ya Njaa" } },
     'cover-news-19':                  { file: 'news-19.svg', topic: { so: "Maalgelinta Beeraha", en: "Farm Investment", ar: "الاستثمار الزراعي", sw: "Uwekezaji wa Kilimo" } },
+    'cover-news-20':                  { file: 'news-20.svg', topic: { so: "Ilaalinta Ayaxa", en: "Locust Watch", ar: "مراقبة الجراد", sw: "Ufuatiliaji wa Nzige" } },
+    'cover-news-21':                  { file: 'news-21.svg', topic: { so: "Qandhada Rift Valley", en: "Rift Valley Fever", ar: "حمى الوادي المتصدع", sw: "Homa ya Bonde la Ufa" } },
 
     // ---------- New articles (user images in assets/ with title names) ----------
     'cover-wheat-farming':            { file: '../Wheat Farming.webp',                              topic: { so: "Qamadi",        en: "Wheat",        ar: "القمح",          sw: "Ngano" } },
@@ -182,11 +191,11 @@
   }
 
   function categoryFor(key) {
-    if (/dairy|poultry|goat|sheep|cattle|beef|camel|fish|rabbit|bee|feed|livestock/.test(key)) return { v: 'livestock', ico: '🐄', tag: 'Xoolaha' };
+    if (/dairy|poultry|goat|sheep|cattle|beef|camel|fish|rabbit|bee|feed|livestock|ppr|rift-valley/.test(key)) return { v: 'livestock', ico: '🐄', tag: 'Xoolaha' };
     if (/irrigation|drip|sprinkler|furrow|borehole|water|rainwater|fertigation|greenhouse-irrig/.test(key)) return { v: 'irrigation', ico: '💧', tag: 'Waraabka' };
     if (/climate|weather|rainy|dry|drought|flood|windbreak|shade|agroforestry/.test(key)) return { v: 'climate', ico: '☁️', tag: 'Cimilada' };
     if (/soil|compost|cover-crop|no-till|mulching-soil|vermicompost|soil-test/.test(key)) return { v: 'soil', ico: '🌱', tag: 'Carrada' };
-    if (/pest|disease|aphid|whitefly|blight|mildew|rot|armyworm|preventing/.test(key)) return { v: 'pests', ico: '🐛', tag: 'Cudurrada' };
+    if (/pest|disease|aphid|whitefly|blight|mildew|rot|armyworm|preventing|locust|tuta|fruit-fly|striga|wilt/.test(key)) return { v: 'pests', ico: '🐛', tag: 'Cudurrada' };
     if (/news/.test(key)) return { v: 'news', ico: '📰', tag: 'Wararka' };
     if (/precision|organic|food-security|vertical-farming|crop-rotation/.test(key)) return { v: 'tech', ico: '🔬', tag: 'Tignoolajiyo' };
     return { v: 'crops', ico: '🌾', tag: 'Dalagga' };

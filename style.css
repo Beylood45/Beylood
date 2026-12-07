@@ -4589,3 +4589,58 @@ html:not(.auth-member) .only-member { display: none !important; }
 @media (max-width: 560px) {
   .footer-grid:has(> div:nth-child(4)) { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
 }
+
+/* Phase 3 pest & disease covers (fallback colours under the SVG) */
+.cover-desert-locust { background: linear-gradient(135deg, #92400E 0%, #F59E0B 100%); }
+.cover-desert-locust::after { content: none; }
+.cover-tuta-absoluta { background: linear-gradient(135deg, #9F1239 0%, #FB7185 100%); }
+.cover-tuta-absoluta::after { content: none; }
+.cover-fruit-fly { background: linear-gradient(135deg, #B45309 0%, #FBBF24 100%); }
+.cover-fruit-fly::after { content: none; }
+.cover-striga { background: linear-gradient(135deg, #6D28D9 0%, #C084FC 100%); }
+.cover-striga::after { content: none; }
+.cover-bacterial-wilt { background: linear-gradient(135deg, #365314 0%, #A3E635 100%); }
+.cover-bacterial-wilt::after { content: none; }
+.cover-ppr { background: linear-gradient(135deg, #7C2D12 0%, #FB923C 100%); }
+.cover-ppr::after { content: none; }
+.cover-rift-valley-fever { background: linear-gradient(135deg, #1E3A8A 0%, #38BDF8 100%); }
+.cover-rift-valley-fever::after { content: none; }
+
+/* ============================================================
+   QAAMUUS — Agricultural glossary (qaamuus.html)
+   ============================================================ */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.gls-wrap { max-width: 1040px; margin: 0 auto; }
+.gls-tools { display: flex; align-items: center; gap: 14px; margin: 22px 0 12px; flex-wrap: wrap; }
+.gls-search { flex: 1 1 320px; display: flex; align-items: center; gap: 10px; background: #fff; border: 1.5px solid var(--gray-200); border-radius: 14px; padding: 0 14px; height: 50px; box-shadow: var(--shadow-soft); color: var(--gray-500); }
+.gls-search:focus-within { border-color: var(--green-500); }
+.gls-search input { flex: 1; border: 0; outline: 0; background: transparent; font: inherit; font-size: 15px; color: var(--gray-900); min-width: 0; height: 100%; }
+.gls-count { font-size: 13px; font-weight: 700; color: var(--green-700); background: var(--green-50); padding: 6px 12px; border-radius: 999px; white-space: nowrap; }
+.gls-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+.gls-chip { border: 1.5px solid var(--gray-200); background: #fff; color: var(--gray-700); font: inherit; font-size: 13px; font-weight: 600; padding: 7px 14px; border-radius: 999px; cursor: pointer; transition: all .15s ease; }
+.gls-chip:hover { border-color: var(--green-500); color: var(--green-700); }
+.gls-chip.is-active { background: var(--navy-700, #0F3F7E); border-color: var(--navy-700, #0F3F7E); color: #fff; }
+.gls-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.gls-item { background: #fff; border: 1px solid var(--gray-100); border-radius: 16px; padding: 16px 18px; box-shadow: var(--shadow-soft); scroll-margin-top: 120px; }
+.gls-item[hidden] { display: none !important; }
+.gls-item.is-target { border-color: var(--green-500); box-shadow: 0 0 0 3px rgba(59,169,53,.18); }
+.gls-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.gls-term { margin: 0; font-size: 18px; font-weight: 800; color: var(--navy-700, #0F3F7E); line-height: 1.3; }
+.gls-cat { flex: 0 0 auto; font-size: 11px; font-weight: 700; color: var(--green-700); background: var(--green-50); padding: 3px 9px; border-radius: 999px; }
+.gls-tr { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 8px 0 6px; font-size: 13px; color: var(--gray-700); }
+.gls-tr b { font-size: 10px; letter-spacing: .06em; color: var(--gray-500); margin-inline-end: 3px; }
+.gls-def { margin: 6px 0 0; font-size: 14px; line-height: 1.65; color: var(--gray-700); }
+.gls-more { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 700; color: var(--green-700); text-decoration: none; }
+.gls-more:hover { text-decoration: underline; }
+.gls-empty, .gls-note { text-align: center; color: var(--gray-500); font-size: 14px; margin-top: 22px; }
+.gls-note a, .gls-empty a { color: var(--green-700); font-weight: 700; }
+[data-theme="dark"] .gls-search, [data-theme="dark"] .gls-chip, [data-theme="dark"] .gls-item { background: var(--gray-50); border-color: var(--gray-200); }
+[data-theme="dark"] .gls-term { color: #e5edf7; }
+[data-theme="dark"] .gls-chip.is-active { background: var(--green-600, #2E8B2A); border-color: var(--green-600, #2E8B2A); }
+@media (max-width: 720px) {
+  .gls-list { grid-template-columns: 1fr; }
+  .gls-chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
+  .gls-chips::-webkit-scrollbar { display: none; }
+  .gls-chip { flex: 0 0 auto; }
+  .gls-count { width: 100%; text-align: center; }
+}

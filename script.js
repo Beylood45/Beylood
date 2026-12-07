@@ -1328,6 +1328,7 @@
     { url: 'calendar.html',    cat: 'Qalab',    title: { so: 'Jadwalka Beeritaanka', en: 'Crop Calendar', ar: 'تقويم الزراعة', sw: 'Kalenda ya Kilimo' } },
     { url: 'beertayda.html',   cat: 'Qalab',    title: { so: 'Beertayda', en: 'My Farm', ar: 'مزرعتي', sw: 'Shamba Langu' } },
     { url: 'calculators.html', cat: 'Qalab',    title: { so: 'Xisaabiyaha Beeraha', en: 'Farm Calculators', ar: 'حاسبات المزرعة', sw: 'Vikokotoo' } },
+    { url: 'qaamuus.html',     cat: 'Qalab',    title: { so: 'Qaamuuska Erayada Beeraha', en: 'Agricultural Glossary', ar: 'معجم المصطلحات الزراعية', sw: 'Kamusi ya Istilahi za Kilimo' } },
     { url: 'weather.html',     cat: 'Qalab',    title: { so: 'Cimilada', en: 'Weather', ar: 'الطقس', sw: 'Hali ya Hewa' } },
     { url: 'ask.html',         cat: 'Caawiye', title: { so: 'Waydii Caawiyaha Beylood', en: 'Ask the Beylood Assistant', ar: 'اسأل مساعد بيلود', sw: 'Uliza Msaidizi wa Beylood' } },
     { url: 'faq.html',         cat: 'FAQ',      title: { so: 'Su\'aalo badanaa la isweydiiyo', en: 'FAQ', ar: 'الأسئلة الشائعة', sw: 'Maswali' } }
