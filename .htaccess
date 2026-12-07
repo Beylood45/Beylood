@@ -108,7 +108,10 @@ DirectoryIndex index.html
     Header set Cache-Control "public, max-age=2592000"
   </FilesMatch>
   <FilesMatch "\.html$">
-    Header set Cache-Control "no-cache, no-store, must-revalidate"
+    # no-cache = the browser keeps a copy but checks with the server every time
+    # (a quick "304 Not Modified" instead of re-downloading the whole page).
+    # Updates still appear immediately; back/forward navigation also gets faster.
+    Header set Cache-Control "no-cache"
   </FilesMatch>
   # Service worker + manifest must always revalidate so PWA updates ship instantly.
   <FilesMatch "^(sw\.js|manifest\.json)$">
