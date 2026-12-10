@@ -1550,3 +1550,50 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+
+/* ---------- Back button (←) on every page except the homepage ----------
+   Uses the browser history when the visitor came from another Beylood page;
+   otherwise goes to the page's natural parent (category / news / home).
+   Important for the installed app, which has no browser back button. */
+(function () {
+  function init() {
+    var file = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+    if (file === '' || file === 'index.html') return;
+    var nav = document.querySelector('.site-header .nav');
+    var logo = nav && nav.querySelector('.logo');
+    if (!nav || !logo || nav.querySelector('.back-btn')) return;
+    // Group the arrow with the logo so the header's space-between layout keeps them together
+    var start = document.createElement('div');
+    start.className = 'nav-start';
+    nav.insertBefore(start, logo);
+    start.appendChild(logo);
+
+    var LBL = { so: 'Dib u noqo', en: 'Go back', ar: 'رجوع', sw: 'Rudi nyuma' };
+    function lang() { return (document.documentElement.lang || 'so').slice(0, 2); }
+    function fallback() {
+      var a = document.querySelector('.article-back');
+      if (a && a.getAttribute('href')) return a.getAttribute('href');
+      if (/^news-\d+\.html$/.test(file)) return 'news.html';
+      if (/^(article|pest|disease)-/.test(file)) return 'articles.html';
+      if (/^category-/.test(file)) return 'categories.html';
+      return 'index.html';
+    }
+    function cameFromSite() {
+      try { return !!document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1; }
+      catch (e) { return false; }
+    }
+
+    var btn = document.createElement('a');
+    btn.className = 'back-btn';
+    btn.href = fallback();
+    btn.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>';
+    function label() { var t = LBL[lang()] || LBL.so; btn.setAttribute('aria-label', t); btn.title = t; }
+    label();
+    btn.addEventListener('click', function (e) {
+      if (cameFromSite()) { e.preventDefault(); history.back(); }
+    });
+    start.insertBefore(btn, logo);
+    new MutationObserver(label).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
