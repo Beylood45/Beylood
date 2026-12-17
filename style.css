@@ -4712,3 +4712,22 @@ html:not(.auth-member) .only-member { display: none !important; }
 @media (max-width: 360px) {
   .back-btn + .logo .logo-name { display: none; }
 }
+
+/* ---------- About: founder headline + expertise tags (from LinkedIn) ---------- */
+.about-headline {
+  margin: 14px 0 0; padding-inline-start: 14px; border-inline-start: 4px solid var(--green-500, #3BA935);
+  font-size: 18px; font-weight: 600; line-height: 1.55; color: var(--navy-700, #0B3367);
+}
+.about-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.about-tag {
+  display: inline-flex; align-items: center; padding: 6px 13px; border-radius: 999px;
+  background: var(--green-50, #ECFDF3); color: var(--green-700, #15803D);
+  border: 1px solid rgba(59,169,53,.25); font-size: 13px; font-weight: 700;
+}
+.founder-spec { margin-top: 6px; font-size: 12.5px; line-height: 1.5; color: var(--gray-500, #6B7280); }
+[data-theme="dark"] .about-headline { color: #e5edf7; }
+[data-theme="dark"] .about-tag { background: rgba(59,169,53,.14); color: #9BE37F; border-color: rgba(155,227,127,.3); }
+@media (max-width: 640px) {
+  .about-headline { font-size: 16px; }
+  .about-tag { font-size: 12px; padding: 5px 11px; }
+}

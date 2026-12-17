@@ -87,10 +87,10 @@ DirectoryIndex index.html
   ExpiresByType font/woff2                "access plus 1 year"
   ExpiresByType application/font-woff     "access plus 1 year"
 
-  # 1 month for CSS/JS (still allows quick updates)
-  ExpiresByType text/css                  "access plus 1 month"
-  ExpiresByType application/javascript    "access plus 1 month"
-  ExpiresByType text/javascript           "access plus 1 month"
+  # CSS/JS: always revalidate (cheap 304 when unchanged) — no ?v= bumps needed
+  ExpiresByType text/css                  "access plus 0 seconds"
+  ExpiresByType application/javascript    "access plus 0 seconds"
+  ExpiresByType text/javascript           "access plus 0 seconds"
 
   # No cache for the HTML — so updates appear immediately
   ExpiresByType text/html                 "access plus 0 seconds"
@@ -104,8 +104,10 @@ DirectoryIndex index.html
   <FilesMatch "\.(woff2|woff|ttf|png|jpg|jpeg|svg|webp|avif|ico|gif)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
+  # CSS/JS: the browser keeps a copy but checks the ETag on each load (304 if unchanged),
+  # so an edited file is picked up at once without renaming or ?v= changes.
   <FilesMatch "\.(css|js)$">
-    Header set Cache-Control "public, max-age=2592000"
+    Header set Cache-Control "no-cache"
   </FilesMatch>
   <FilesMatch "\.html$">
     # no-cache = the browser keeps a copy but checks with the server every time
@@ -133,11 +135,14 @@ DirectoryIndex index.html
   RewriteRule \.(js|css)$ - [E=Cache-Control:no-cache]
   RewriteRule ^sw\.js$ - [E=Cache-Control:no-cache]
 </IfModule>
-# Also lower the browser TTL for code so returning visitors revalidate
-# quickly (the service worker still versions assets on top of this).
+# Code files always revalidate; the service worker + manifest never cache.
+# (Kept last so it wins over the earlier rules.)
 <IfModule mod_headers.c>
   <FilesMatch "\.(css|js)$">
-    Header set Cache-Control "public, max-age=3600, must-revalidate"
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "^(sw\.js|manifest\.json)$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
   </FilesMatch>
 </IfModule>
 

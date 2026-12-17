@@ -138,6 +138,8 @@
     'cover-news-19':                  { file: 'news-19.svg', topic: { so: "Maalgelinta Beeraha", en: "Farm Investment", ar: "الاستثمار الزراعي", sw: "Uwekezaji wa Kilimo" } },
     'cover-news-20':                  { file: 'news-20.svg', topic: { so: "Ilaalinta Ayaxa", en: "Locust Watch", ar: "مراقبة الجراد", sw: "Ufuatiliaji wa Nzige" } },
     'cover-news-21':                  { file: 'news-21.svg', topic: { so: "Qandhada Rift Valley", en: "Rift Valley Fever", ar: "حمى الوادي المتصدع", sw: "Homa ya Bonde la Ufa" } },
+    'cover-news-22':                  { file: 'news-22.svg', topic: { so: "Amniga Cuntada", en: "Food Security", ar: "الأمن الغذائي", sw: "Usalama wa Chakula" } },
+    'cover-news-23':                  { file: 'news-23.svg', topic: { so: "Dalagga Deyr", en: "Deyr Crops", ar: "محاصيل الدير", sw: "Mazao ya Deyr" } },
 
     // ---------- New articles (user images in assets/ with title names) ----------
     'cover-wheat-farming':            { file: '../Wheat Farming.webp',                              topic: { so: "Qamadi",        en: "Wheat",        ar: "القمح",          sw: "Ngano" } },

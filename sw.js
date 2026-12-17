@@ -11,8 +11,12 @@
      • Push Notification handlers (structure ready; off until enabled)
      • Background Sync queue (IndexedDB) for pending requests
    Bump VERSION to ship an update (clients are notified).
+   Updating CSS/JS: just edit the file and bump VERSION here.
+   Do NOT change the ?v= in the HTML pages any more — .htaccess
+   now sends "no-cache" for CSS/JS, so browsers revalidate (304)
+   and pick up edits by themselves. Small change = small commit.
    ============================================================ */
-const VERSION    = 'v62-20261210';
+const VERSION    = 'v65-20261217';
 const SHELL      = 'beylood-shell-' + VERSION;
 const STATIC     = 'beylood-static-' + VERSION;   // css / js (SWR)
 const IMAGES     = 'beylood-img-' + VERSION;       // images / fonts (cache-first)
