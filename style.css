@@ -4731,3 +4731,34 @@ html:not(.auth-member) .only-member { display: none !important; }
   .about-headline { font-size: 16px; }
   .about-tag { font-size: 12px; padding: 5px 11px; }
 }
+
+/* ---------- "Ma ku caawisay?" feedback box (end of articles) ---------- */
+.fb-box {
+  margin: 34px 0 8px; padding: 18px 20px; border-radius: 16px;
+  background: var(--green-50, #ECFDF3); border: 1px solid rgba(59,169,53,.22);
+}
+.fb-ask { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+.fb-q { margin: 0; font-size: 16px; font-weight: 700; color: var(--navy-700, #0B3367); }
+.fb-btns { display: flex; gap: 10px; }
+.fb-btn {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border-radius: 999px; cursor: pointer;
+  background: #fff; border: 1.5px solid var(--gray-200, #E5E7EB); color: var(--navy-700, #0B3367);
+  font: inherit; font-size: 14px; font-weight: 700; transition: all .15s ease;
+}
+.fb-btn:hover { border-color: var(--green-500, #3BA935); color: var(--green-700, #15803D); transform: translateY(-1px); }
+.fb-btn[data-v="down"]:hover { border-color: #F59E0B; color: #B45309; }
+.fb-btn:focus-visible { outline: 3px solid var(--green-500, #3BA935); outline-offset: 2px; }
+.fb-done { display: flex; align-items: center; gap: 12px; color: var(--green-700, #15803D); }
+.fb-done-down { color: #B45309; }
+.fb-done p { margin: 0; font-size: 15px; font-weight: 600; color: var(--gray-700, #374151); }
+.fb-done a { color: var(--green-700, #15803D); font-weight: 700; }
+.fb-done svg { flex: 0 0 auto; width: 22px; height: 22px; }
+[data-theme="dark"] .fb-box { background: rgba(59,169,53,.10); border-color: rgba(155,227,127,.25); }
+[data-theme="dark"] .fb-q { color: #e5edf7; }
+[data-theme="dark"] .fb-btn { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.18); color: #e5edf7; }
+[data-theme="dark"] .fb-done p { color: #cbd5e1; }
+@media (max-width: 640px) {
+  .fb-ask { flex-direction: column; align-items: flex-start; }
+  .fb-btns { width: 100%; }
+  .fb-btn { flex: 1; justify-content: center; }
+}

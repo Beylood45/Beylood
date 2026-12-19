@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 525" width="1200" height="525" role="img" aria-label="Greenhouse — Greenhouse">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E4F5A"/><stop offset="1" stop-color="#2BA3A0"/></linearGradient>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.2" fill="#fff" opacity=".10"/></pattern>
+  </defs>
+  <rect width="1200" height="525" fill="url(#bg)"/>
+  <rect width="1200" height="525" fill="url(#dots)"/>
+  <g opacity=".14" fill="none" stroke="#fff" stroke-width="3"><path d="M-20 470 Q300 430 620 470 T1220 450"/><path d="M-20 505 Q300 465 620 505 T1220 485"/></g>
+  <g transform="translate(600 190) scale(.95)"><path d="M-150 110V-10Q0 -120 150 -10V110Z" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M-75 110V-60M75 110V-60M0 110V-80" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/><path d="M0 100V40M0 60c-20-4-32-18-34-38 20 4 32 18 34 38z" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(70 30) scale(.35)" d="M0 -95C34 -48 60 -14 60 22A60 60 0 0 1 -60 22C-60 -14 -34 -48 0 -95Z" fill="#fff"/></g>
+  <text x="600" y="392" text-anchor="middle" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" fill="#fff">Greenhouse</text>
+  <text x="600" y="436" text-anchor="middle" font-family="Poppins,Cairo,Segoe UI,Tahoma,Arial,sans-serif" font-size="28" font-weight="500" fill="#fff" opacity=".82">Greenhouse · بيوت محمية · Greenhouse</text>
+  <text x="1152" y="496" text-anchor="end" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#fff" opacity=".5" letter-spacing="4">BEYLOOD</text>
+</svg>

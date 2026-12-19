@@ -16,7 +16,7 @@
    now sends "no-cache" for CSS/JS, so browsers revalidate (304)
    and pick up edits by themselves. Small change = small commit.
    ============================================================ */
-const VERSION    = 'v65-20261217';
+const VERSION    = 'v66-20261218';
 const SHELL      = 'beylood-shell-' + VERSION;
 const STATIC     = 'beylood-static-' + VERSION;   // css / js (SWR)
 const IMAGES     = 'beylood-img-' + VERSION;       // images / fonts (cache-first)

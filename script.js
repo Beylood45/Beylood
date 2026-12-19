@@ -1597,3 +1597,63 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+
+/* ---------- "Ma ku caawisay?" 👍👎 feedback at the end of every article ----------
+   One vote per page (saved in localStorage). The vote is sent to Google Analytics
+   as the event "article_feedback" (vote = up / down) — see GA4 → Reports → Events. */
+(function () {
+  var KEY = 'beylood_feedback_v1';
+  var L4 = ['so', 'en', 'ar', 'sw'];
+  function lang() { var l = (document.documentElement.lang || 'so').slice(0, 2); return L4.indexOf(l) < 0 ? 'so' : l; }
+  function sp(t) {
+    var cur = lang();
+    return L4.map(function (l, i) { return '<span data-lang="' + l + '"' + (l === cur ? '' : ' hidden') + '>' + t[i] + '</span>'; }).join('');
+  }
+  function read() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
+  function save(m) { try { localStorage.setItem(KEY, JSON.stringify(m)); } catch (e) {} }
+  var UP = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/></svg>';
+  var DOWN = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 14V2"/><path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"/></svg>';
+
+  function init() {
+    var body = document.querySelector('.article-page .article-body');
+    if (!body || document.querySelector('.fb-box')) return;
+    var page = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+    var box = document.createElement('section');
+    box.className = 'fb-box';
+    box.setAttribute('aria-live', 'polite');
+    box.innerHTML =
+      '<div class="fb-ask">' +
+        '<p class="fb-q">' + sp(['Maqaalkani ma ku caawiyay?', 'Was this article helpful?', 'هل كان هذا المقال مفيداً؟', 'Je, makala hii imekusaidia?']) + '</p>' +
+        '<div class="fb-btns">' +
+          '<button type="button" class="fb-btn" data-v="up">' + UP + sp(['Haa', 'Yes', 'نعم', 'Ndiyo']) + '</button>' +
+          '<button type="button" class="fb-btn" data-v="down">' + DOWN + sp(['Maya', 'No', 'لا', 'Hapana']) + '</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="fb-done fb-done-up" hidden>' + UP + '<p>' + sp(['Mahadsanid! Jawaabtaadu waxay naga caawinaysaa inaan wanaajinno Beylood.', 'Thank you! Your feedback helps us improve Beylood.', 'شكراً لك! ملاحظتك تساعدنا على تحسين بيلود.', 'Asante! Maoni yako yanatusaidia kuboresha Beylood.']) + '</p></div>' +
+      '<div class="fb-done fb-done-down" hidden>' + DOWN + '<p>' +
+        sp(['Mahadsanid. Maxaa ka maqnaa? <a href="contact.html">Noo sheeg</a> ama <a href="ask.html">waydii Caawiyaha Beylood</a>.',
+            'Thank you. What was missing? <a href="contact.html">Tell us</a> or <a href="ask.html">ask the Beylood Assistant</a>.',
+            'شكراً لك. ما الذي كان ناقصاً؟ <a href="contact.html">أخبرنا</a> أو <a href="ask.html">اسأل مساعد بيلود</a>.',
+            'Asante. Nini kilikosekana? <a href="contact.html">Tuambie</a> au <a href="ask.html">uliza Msaidizi wa Beylood</a>.']) +
+      '</p></div>';
+    body.parentNode.insertBefore(box, body.nextSibling);
+
+    function show(v) {
+      box.querySelector('.fb-ask').hidden = true;
+      box.querySelector('.fb-done-up').hidden = v !== 'up';
+      box.querySelector('.fb-done-down').hidden = v !== 'down';
+      box.classList.add('is-done');
+    }
+    var votes = read();
+    if (votes[page]) show(votes[page]);
+    box.querySelectorAll('.fb-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-v');
+        var m = read(); m[page] = v; save(m);
+        try { if (typeof window.beyTrack === 'function') window.beyTrack('article_feedback', { vote: v, page_path: '/' + page, language: lang() }); } catch (e) {}
+        show(v);
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
