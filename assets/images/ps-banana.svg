@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 525" width="1200" height="525" role="img" aria-label="Banana">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C420C"/><stop offset="1" stop-color="#E58A2B"/></linearGradient>
+  <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.2" fill="#fff" opacity=".10"/></pattern></defs>
+  <rect width="1200" height="525" fill="url(#bg)"/><rect width="1200" height="525" fill="url(#dots)"/>
+  <g opacity=".14" fill="none" stroke="#fff" stroke-width="3"><path d="M-20 470 Q300 430 620 470 T1220 450"/><path d="M-20 505 Q300 465 620 505 T1220 485"/></g>
+  <g transform="translate(600 195) scale(1.05)"><path transform="rotate(-18)" d="M-30 -96C-78 -10 -46 72 46 98" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round" opacity="0.7"/><path transform="rotate(0)" d="M-30 -96C-78 -10 -46 72 46 98" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round" opacity="1"/><path transform="rotate(18)" d="M-30 -96C-78 -10 -46 72 46 98" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round" opacity="0.85"/><path d="M-30 -96L-36 -124" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="600" y="392" text-anchor="middle" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="56" font-weight="700" fill="#fff">Banana</text>
+  <text x="600" y="436" text-anchor="middle" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="28" font-weight="500" fill="#fff" opacity=".82">Moos · Ndizi</text>
+</svg>

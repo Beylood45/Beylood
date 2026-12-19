@@ -140,6 +140,16 @@
     'cover-news-21':                  { file: 'news-21.svg', topic: { so: "Qandhada Rift Valley", en: "Rift Valley Fever", ar: "حمى الوادي المتصدع", sw: "Homa ya Bonde la Ufa" } },
     'cover-news-22':                  { file: 'news-22.svg', topic: { so: "Amniga Cuntada", en: "Food Security", ar: "الأمن الغذائي", sw: "Usalama wa Chakula" } },
     'cover-news-23':                  { file: 'news-23.svg', topic: { so: "Dalagga Deyr", en: "Deyr Crops", ar: "محاصيل الدير", sw: "Mazao ya Deyr" } },
+    'cover-ps-mango':                  { file: 'ps-mango.svg', topic: { so: "Cambe", en: "Mango", ar: "المانجو", sw: "Embe" } },
+    'cover-ps-banana':                 { file: 'ps-banana.svg', topic: { so: "Moos", en: "Banana", ar: "الموز", sw: "Ndizi" } },
+    'cover-ps-orange':                 { file: 'ps-orange.svg', topic: { so: "Oraanji", en: "Orange", ar: "البرتقال", sw: "Chungwa" } },
+    'cover-ps-avocado':                { file: 'ps-avocado.svg', topic: { so: "Afakaado", en: "Avocado", ar: "الأفوكادو", sw: "Parachichi" } },
+    'cover-ps-papaya':                 { file: 'ps-papaya.svg', topic: { so: "Babaay", en: "Papaya", ar: "البابايا", sw: "Papai" } },
+    'cover-ps-tomato':                 { file: 'ps-tomato.svg', topic: { so: "Yaanyo", en: "Tomato", ar: "الطماطم", sw: "Nyanya" } },
+    'cover-ps-onion':                  { file: 'ps-onion.svg', topic: { so: "Basal", en: "Onion", ar: "البصل", sw: "Kitunguu" } },
+    'cover-ps-cabbage':                { file: 'ps-cabbage.svg', topic: { so: "Kaabash", en: "Cabbage", ar: "الملفوف", sw: "Kabichi" } },
+    'cover-ps-cucumber':               { file: 'ps-cucumber.svg', topic: { so: "Qajaar", en: "Cucumber", ar: "الخيار", sw: "Tango" } },
+    'cover-ps-pepper':                 { file: 'ps-pepper.svg', topic: { so: "Basbaas", en: "Pepper", ar: "الفلفل", sw: "Pilipili" } },
 
     // ---------- New articles (user images in assets/ with title names) ----------
     'cover-wheat-farming':            { file: '../Wheat Farming.webp',                              topic: { so: "Qamadi",        en: "Wheat",        ar: "القمح",          sw: "Ngano" } },

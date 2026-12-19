@@ -4873,3 +4873,122 @@ html:not(.auth-member) .only-member { display: none !important; }
   #tools .grid-cats > .card-cat:last-child:nth-child(3n+1) { grid-column: auto; }
   #tools .grid-cats > .card-cat:last-child:nth-child(2n+1) { grid-column: 1 / -1; }
 }
+
+/* ============================================================
+   PLANT SCIENCE — hub, anatomy, taxonomy, libraries, profiles
+   ============================================================ */
+.ps-wrap { max-width: 1120px; margin: 0 auto; }
+.ps-tabs { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 0 22px; padding: 6px; border-radius: 16px;
+  background: #fff; border: 1px solid var(--gray-100, #F3F4F6); box-shadow: var(--shadow-soft); position: sticky; top: 74px; z-index: 5; }
+.ps-tabs::-webkit-scrollbar { display: none; }
+.ps-tab { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 12px; text-decoration: none;
+  font-size: 14px; font-weight: 700; color: var(--gray-700, #374151); white-space: nowrap; }
+.ps-tab svg { width: 18px; height: 18px; color: var(--green-600, #2E8B2A); }
+.ps-tab:hover { background: var(--green-50, #ECFDF3); color: var(--green-700, #15803D); }
+.ps-tab.is-active { background: var(--navy-700, #0B3367); color: #fff; }
+.ps-tab.is-active svg { color: #9BE37F; }
+.ps-lead { font-size: 16.5px; line-height: 1.75; color: var(--gray-700, #374151); max-width: 820px; }
+.ps-note { display: flex; gap: 10px; align-items: flex-start; margin: 16px 0; padding: 12px 16px; border-radius: 14px;
+  background: #FFFBEB; border: 1px solid #FDE68A; color: #78350F; font-size: 14px; line-height: 1.6; }
+.ps-note-bot { background: #EFF6FF; border-color: #BFDBFE; color: #1E3A8A; }
+.ps-cats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 22px 0 8px; }
+.ps-cat { display: flex; flex-direction: column; gap: 8px; padding: 20px; border-radius: 18px; text-decoration: none; color: inherit;
+  background: #fff; border: 1px solid var(--gray-100, #F3F4F6); box-shadow: var(--shadow-soft); transition: transform .2s ease, box-shadow .2s ease; }
+.ps-cat:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(15,63,126,.14); }
+.ps-cat-ic { width: 48px; height: 48px; border-radius: 14px; display: inline-flex; align-items: center; justify-content: center; color: #fff; }
+.ps-cat-ic svg { width: 26px; height: 26px; }
+.ps-cat h3 { margin: 4px 0 0; font-size: 18px; font-weight: 800; color: var(--navy-700, #0B3367); }
+.ps-cat p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--gray-600, #4B5563); }
+.ps-cat .ps-meta { margin-top: auto; font-size: 12.5px; font-weight: 800; color: var(--green-700, #15803D); }
+.ps-toolbar { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 18px 0 10px; }
+.ps-search { flex: 1 1 300px; display: flex; align-items: center; gap: 10px; height: 50px; padding: 0 14px; border-radius: 14px;
+  background: #fff; border: 1.5px solid var(--gray-200, #E5E7EB); box-shadow: var(--shadow-soft); color: var(--gray-500, #6B7280); }
+.ps-search:focus-within { border-color: var(--green-500, #3BA935); }
+.ps-search input { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: transparent; font: inherit; font-size: 15px; color: var(--gray-900, #111827); }
+.ps-count { font-size: 13px; font-weight: 800; color: var(--green-700, #15803D); background: var(--green-50, #ECFDF3); padding: 6px 12px; border-radius: 999px; }
+.ps-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.ps-chip { border: 1.5px solid var(--gray-200, #E5E7EB); background: #fff; color: var(--gray-700, #374151); font: inherit; font-size: 13px; font-weight: 700; padding: 7px 14px; border-radius: 999px; cursor: pointer; }
+.ps-chip.is-active { background: var(--navy-700, #0B3367); border-color: var(--navy-700, #0B3367); color: #fff; }
+.ps-empty { text-align: center; color: var(--gray-500, #6B7280); padding: 18px; }
+.ps-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.ps-grid [data-ps-item][hidden] { display: none !important; }
+.ps-card-sci { margin: 4px 0 0; font-size: 13px; color: var(--gray-500, #6B7280); }
+.ps-soon { margin-top: 18px; font-size: 13.5px; color: var(--gray-500, #6B7280); text-align: center; }
+.ps-results { display: grid; gap: 8px; margin-top: 6px; }
+.ps-res { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 12px; background: #fff; border: 1px solid var(--gray-100, #F3F4F6); text-decoration: none; color: inherit; }
+.ps-res:hover { border-color: var(--green-500, #3BA935); }
+.ps-res b { color: var(--navy-700, #0B3367); }
+.ps-res small { margin-inline-start: auto; font-size: 12px; font-weight: 700; color: var(--green-700, #15803D); background: var(--green-50, #ECFDF3); padding: 3px 9px; border-radius: 999px; }
+/* anatomy */
+.ps-jump { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 20px; }
+.ps-jump a { font-size: 13px; font-weight: 700; text-decoration: none; padding: 7px 12px; border-radius: 999px; background: var(--green-50, #ECFDF3); color: var(--green-700, #15803D); }
+.ps-part { display: grid; grid-template-columns: 240px 1fr; gap: 24px; align-items: start; padding: 22px; margin-bottom: 16px; border-radius: 20px;
+  background: #fff; border: 1px solid var(--gray-100, #F3F4F6); box-shadow: var(--shadow-soft); scroll-margin-top: 140px; }
+.ps-ill { width: 100%; height: auto; background: #F9FAFB; border-radius: 16px; padding: 8px; }
+.ps-part h2 { margin: 0 0 4px; font-size: 22px; font-weight: 800; color: var(--navy-700, #0B3367); }
+.ps-names { margin: 0 0 10px; font-size: 13px; color: var(--gray-500, #6B7280); display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.ps-part h3 { margin: 14px 0 6px; font-size: 14px; font-weight: 800; color: var(--green-700, #15803D); text-transform: uppercase; letter-spacing: .03em; }
+.ps-part p, .ps-part li { font-size: 15px; line-height: 1.7; color: var(--gray-700, #374151); }
+.ps-part ul { margin: 0; padding-inline-start: 20px; }
+/* taxonomy */
+.ps-table-wrap { overflow-x: auto; border-radius: 16px; border: 1px solid var(--gray-100, #F3F4F6); box-shadow: var(--shadow-soft); background: #fff; margin: 10px 0 18px; }
+.ps-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 640px; }
+.ps-table th, .ps-table td { padding: 11px 14px; text-align: start; border-bottom: 1px solid var(--gray-100, #F3F4F6); vertical-align: top; }
+.ps-table thead th { background: var(--navy-700, #0B3367); color: #fff; font-weight: 700; position: sticky; top: 0; }
+.ps-table tbody tr:nth-child(even) { background: var(--gray-50, #F9FAFB); }
+.ps-table td:first-child { font-weight: 700; color: var(--navy-700, #0B3367); }
+.ps-table i { color: var(--green-700, #15803D); }
+.ps-rules { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 10px 0 18px; padding: 0; list-style: none; }
+.ps-rules li { padding: 14px 16px; border-radius: 14px; background: #fff; border: 1px solid var(--gray-100, #F3F4F6); font-size: 14.5px; line-height: 1.6; color: var(--gray-700, #374151); }
+/* profiles */
+.ps-sci { margin: 6px 0 0; font-size: 18px; color: var(--gray-600, #4B5563); }
+.ps-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 18px 0; }
+.ps-facts > div { padding: 12px 14px; border-radius: 12px; background: var(--gray-50, #F9FAFB); border: 1px solid var(--gray-100, #F3F4F6); }
+.ps-facts dt { font-size: 12px; font-weight: 800; color: var(--gray-500, #6B7280); text-transform: uppercase; letter-spacing: .03em; }
+.ps-facts dd { margin: 4px 0 0; font-size: 15px; font-weight: 600; color: var(--gray-900, #111827); }
+.ps-guide { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 22px 0; padding: 16px 18px; border-radius: 14px; background: var(--green-50, #ECFDF3); border: 1px solid rgba(59,169,53,.25); text-decoration: none; color: var(--green-700, #15803D); font-weight: 800; }
+.ps-pn { display: flex; justify-content: space-between; gap: 12px; margin: 22px 0 4px; }
+.ps-pn a { flex: 1; padding: 12px 16px; border-radius: 12px; border: 1px solid var(--gray-200, #E5E7EB); background: #fff; text-decoration: none; color: var(--navy-700, #0B3367); font-weight: 700; font-size: 14px; }
+.ps-pn a:last-child { text-align: end; }
+.ps-pn small { display: block; font-size: 11.5px; font-weight: 700; color: var(--gray-500, #6B7280); text-transform: uppercase; }
+/* dark theme */
+[data-theme="dark"] .ps-tabs, [data-theme="dark"] .ps-cat, [data-theme="dark"] .ps-search, [data-theme="dark"] .ps-chip, [data-theme="dark"] .ps-part,
+[data-theme="dark"] .ps-table-wrap, [data-theme="dark"] .ps-rules li, [data-theme="dark"] .ps-res, [data-theme="dark"] .ps-pn a { background: var(--gray-50); border-color: var(--gray-200); }
+[data-theme="dark"] .ps-tab { color: #cbd5e1; }
+[data-theme="dark"] .ps-cat h3, [data-theme="dark"] .ps-part h2, [data-theme="dark"] .ps-res b, [data-theme="dark"] .ps-pn a, [data-theme="dark"] .ps-table td:first-child { color: #e5edf7; }
+[data-theme="dark"] .ps-table tbody tr:nth-child(even), [data-theme="dark"] .ps-facts > div, [data-theme="dark"] .ps-ill { background: rgba(255,255,255,.04); }
+[data-theme="dark"] .ps-facts dd { color: #e5edf7; }
+[data-theme="dark"] .ps-note { background: rgba(245,158,11,.12); border-color: rgba(245,158,11,.3); color: #FCD34D; }
+[data-theme="dark"] .ps-note-bot { background: rgba(59,130,246,.12); border-color: rgba(59,130,246,.3); color: #BFDBFE; }
+@media (max-width: 960px) {
+  .ps-cats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ps-part { grid-template-columns: 1fr; }
+  .ps-part .ps-ill { max-width: 320px; }
+}
+@media (max-width: 640px) {
+  .ps-tabs { top: 62px; border-radius: 14px; }
+  .ps-cats, .ps-rules, .ps-facts { grid-template-columns: 1fr; }
+  .ps-part { padding: 16px; }
+  .ps-pn { flex-direction: column; }
+  .ps-pn a:last-child { text-align: start; }
+}
+
+/* Plant Science profile covers (fallback colours under the SVG) */
+.cover-ps-mango { background: linear-gradient(135deg, #7C420C 0%, #E58A2B 100%); }
+.cover-ps-banana { background: linear-gradient(135deg, #7C420C 0%, #E58A2B 100%); }
+.cover-ps-orange { background: linear-gradient(135deg, #7C420C 0%, #E58A2B 100%); }
+.cover-ps-avocado { background: linear-gradient(135deg, #7C420C 0%, #E58A2B 100%); }
+.cover-ps-papaya { background: linear-gradient(135deg, #7C420C 0%, #E58A2B 100%); }
+.cover-ps-tomato { background: linear-gradient(135deg, #1D6B2F 0%, #4FB83C 100%); }
+.cover-ps-onion { background: linear-gradient(135deg, #1D6B2F 0%, #4FB83C 100%); }
+.cover-ps-cabbage { background: linear-gradient(135deg, #1D6B2F 0%, #4FB83C 100%); }
+.cover-ps-cucumber { background: linear-gradient(135deg, #1D6B2F 0%, #4FB83C 100%); }
+.cover-ps-pepper { background: linear-gradient(135deg, #1D6B2F 0%, #4FB83C 100%); }
+
+/* Plant Science entry banner (categories page) */
+.ps-cat-banner { display: grid; grid-template-columns: 52px 1fr; column-gap: 16px; row-gap: 4px; align-items: center; margin: 32px 0 0; }
+.ps-cat-banner + .grid-cats { margin-top: 20px; }
+.ps-cat-banner .ps-cat-ic { grid-row: span 2; background: #2E9E3A; }
+.ps-cat-banner h3 { margin: 0; }
+/* Plant Science: filtered-out items must stay hidden even where a display rule is set */
+[data-ps-lib] [hidden] { display: none !important; }
