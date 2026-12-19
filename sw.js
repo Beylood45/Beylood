@@ -16,7 +16,7 @@
    now sends "no-cache" for CSS/JS, so browsers revalidate (304)
    and pick up edits by themselves. Small change = small commit.
    ============================================================ */
-const VERSION    = 'v66-20261218';
+const VERSION    = 'v68-20261219';
 const SHELL      = 'beylood-shell-' + VERSION;
 const STATIC     = 'beylood-static-' + VERSION;   // css / js (SWR)
 const IMAGES     = 'beylood-img-' + VERSION;       // images / fonts (cache-first)
@@ -31,9 +31,9 @@ const KEEP = [SHELL, STATIC, IMAGES, PAGES, SAVED];
 const PRECACHE = [
   './', 'index.html', 'offline.html', 'offline.js',
   'articles.html', 'categories.html', 'news.html', 'about.html', 'contact.html', 'ask.html',
-  'weather.html', 'calculators.html', 'calendar.html', 'beertayda.html', 'faq.html', 'article-gap-guide.html', 'qaamuus.html',
+  'weather.html', 'calculators.html', 'calendar.html', 'beertayda.html', 'faq.html', 'article-gap-guide.html', 'qaamuus.html', 'dhirta.html',
   'style.css', 'script.js', 'cover-images.js', 'ask.css', 'ask.js', 'chatbot-knowledge.js',
-  'weather.js', 'calculators.js', 'pwa.js', 'hero-bg.js', 'hero-bg.css', 'calendar.js', 'beertayda.js', 'home-news.js', 'river-watch.js', 'glossary.js', 'manifest.json',
+  'weather.js', 'calculators.js', 'pwa.js', 'hero-bg.js', 'hero-bg.css', 'calendar.js', 'beertayda.js', 'home-news.js', 'river-watch.js', 'glossary.js', 'plants.js', 'manifest.json',
   'assets/logo-sm.webp', 'assets/logo-transparent-sm.webp', 'assets/icon.png',
   'assets/icon-192.png', 'assets/icon-512.png',
   'fonts/poppins-400.woff2', 'fonts/poppins-500.woff2', 'fonts/poppins-600.woff2', 'fonts/poppins-700.woff2',

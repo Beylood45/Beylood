@@ -1329,6 +1329,7 @@
     { url: 'beertayda.html',   cat: 'Qalab',    title: { so: 'Beertayda', en: 'My Farm', ar: 'مزرعتي', sw: 'Shamba Langu' } },
     { url: 'calculators.html', cat: 'Qalab',    title: { so: 'Xisaabiyaha Beeraha', en: 'Farm Calculators', ar: 'حاسبات المزرعة', sw: 'Vikokotoo' } },
     { url: 'qaamuus.html',     cat: 'Qalab',    title: { so: 'Qaamuuska Erayada Beeraha', en: 'Agricultural Glossary', ar: 'معجم المصطلحات الزراعية', sw: 'Kamusi ya Istilahi za Kilimo' } },
+    { url: 'dhirta.html',      cat: 'Qalab',    title: { so: 'Dhirta: Asalka iyo Qaab-dhismeedka', en: 'Plants: Origins & Anatomy', ar: 'النباتات: الأصل والتشريح', sw: 'Mimea: Asili na Muundo' } },
     { url: 'weather.html',     cat: 'Qalab',    title: { so: 'Cimilada', en: 'Weather', ar: 'الطقس', sw: 'Hali ya Hewa' } },
     { url: 'ask.html',         cat: 'Caawiye', title: { so: 'Waydii Caawiyaha Beylood', en: 'Ask the Beylood Assistant', ar: 'اسأل مساعد بيلود', sw: 'Uliza Msaidizi wa Beylood' } },
     { url: 'faq.html',         cat: 'FAQ',      title: { so: 'Su\'aalo badanaa la isweydiiyo', en: 'FAQ', ar: 'الأسئلة الشائعة', sw: 'Maswali' } }
@@ -1654,6 +1655,88 @@
         show(v);
       });
     });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+
+/* ---------- Article reading tools: table of contents (Tusmada) + reading progress ----------
+   Built from the article's own <h2> headings (all 4 languages are cloned, so the
+   language switcher keeps working). Only on articles with 4+ sections. */
+(function () {
+  var L4 = ['so', 'en', 'ar', 'sw'];
+  function lang() { var l = (document.documentElement.lang || 'so').slice(0, 2); return L4.indexOf(l) < 0 ? 'so' : l; }
+  function sp(t) { var c = lang(); return L4.map(function (l, i) { return '<span data-lang="' + l + '"' + (l === c ? '' : ' hidden') + '>' + t[i] + '</span>'; }).join(''); }
+
+  function init() {
+    var body = document.querySelector('.article-page .article-body');
+    if (!body) return;
+
+    /* Reading progress bar */
+    if (!document.querySelector('.read-progress')) {
+      var bar = document.createElement('div');
+      bar.className = 'read-progress'; bar.setAttribute('aria-hidden', 'true');
+      bar.innerHTML = '<span></span>';
+      document.body.appendChild(bar);
+      var fill = bar.firstChild, ticking = false;
+      var update = function () {
+        ticking = false;
+        var r = body.getBoundingClientRect();
+        var total = r.height - window.innerHeight * 0.6;
+        var p = total > 0 ? Math.min(1, Math.max(0, -r.top / total)) : 0;
+        fill.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+      };
+      window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+      window.addEventListener('resize', update);
+      update();
+    }
+
+    /* Table of contents */
+    if (document.querySelector('.toc')) return;
+    var heads = Array.prototype.filter.call(body.querySelectorAll('h2'), function (h) {
+      return !h.closest('.fb-box, .toc') && h.textContent.trim();
+    });
+    if (heads.length < 4) return;
+    var items = heads.map(function (h, i) {
+      if (!h.id) h.id = 'qayb-' + (i + 1);
+      h.classList.add('toc-target');
+      var clone = h.cloneNode(true);
+      clone.querySelectorAll('[id]').forEach(function (x) { x.removeAttribute('id'); });
+      return '<li><a href="#' + h.id + '" data-toc="' + h.id + '">' + clone.innerHTML + '</a></li>';
+    }).join('');
+    var nav = document.createElement('nav');
+    nav.className = 'toc' + (heads.length > 8 ? ' toc-long' : '');
+    nav.setAttribute('aria-label', 'Table of contents');
+    nav.innerHTML = '<details' + (window.matchMedia && window.matchMedia('(max-width: 640px)').matches ? '' : ' open') + '>' +
+      '<summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>' +
+      '<span class="toc-title">' + sp(['Ku jira maqaalkan', 'In this article', 'محتويات المقال', 'Katika makala hii']) + '</span>' +
+      '<span class="toc-count">' + heads.length + '</span></summary>' +
+      '<ol>' + items + '</ol></details>';
+    var lead = body.querySelector(':scope > .article-lead');
+    if (lead) lead.insertAdjacentElement('afterend', nav); else body.insertBefore(nav, body.firstChild);
+
+    nav.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[data-toc]');
+      if (!a) return;
+      var t = document.getElementById(a.getAttribute('data-toc'));
+      if (!t) return;
+      e.preventDefault();
+      t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      try { history.replaceState(null, '', '#' + t.id); } catch (err) {}
+      if (window.matchMedia && window.matchMedia('(max-width: 640px)').matches) nav.querySelector('details').open = false;
+    });
+
+    /* Highlight the section being read */
+    if ('IntersectionObserver' in window) {
+      var links = {};
+      nav.querySelectorAll('a[data-toc]').forEach(function (a) { links[a.getAttribute('data-toc')] = a; });
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          Object.keys(links).forEach(function (k) { links[k].classList.toggle('is-active', k === en.target.id); });
+        });
+      }, { rootMargin: '-20% 0px -70% 0px' });
+      heads.forEach(function (h) { io.observe(h); });
+    }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
