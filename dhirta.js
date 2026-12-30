@@ -148,7 +148,9 @@
     var a = e.target.closest('[data-az]'); if (!a) return;
     e.preventDefault();
     var h = document.getElementById('dx-L-' + a.getAttribute('data-az'));
-    if (h) window.scrollTo({ top: h.getBoundingClientRect().top + window.scrollY - 150, behavior: 'smooth' });
+    if (!h) return;
+    var bar = root.querySelector('.dx-bar'), under = (parseInt(getComputedStyle(bar).top, 10) || 0) + bar.offsetHeight;   // the sticky bar covers this much
+    window.scrollTo({ top: h.getBoundingClientRect().top + window.scrollY - under - 6, behavior: 'smooth' });
   });
 
   /* ---------- Detail sheet ---------- */
