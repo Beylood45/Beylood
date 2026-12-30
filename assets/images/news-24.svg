@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 525" width="1200" height="525" role="img" aria-label="Beylood — Gu 2026 Harvest">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1D6B2F"/><stop offset="1" stop-color="#4FB83C"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#fff" stroke-width="1" opacity=".07"/></pattern>
+    <radialGradient id="glow" cx=".5" cy=".42" r=".45"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="525" fill="url(#bg)"/>
+  <rect width="1200" height="525" fill="url(#grid)"/>
+  <rect width="1200" height="525" fill="url(#glow)"/>
+  <rect x="48" y="42" width="262" height="44" rx="22" fill="#fff" opacity=".16"/>
+  <circle cx="74" cy="64" r="7" fill="#9BE37F"/>
+  <text x="92" y="71" font-family="Poppins,Cairo,Segoe UI,Tahoma,Arial,sans-serif" font-size="19" font-weight="700" fill="#fff" letter-spacing="2.5">WARARKA · NEWS</text>
+  <g transform="translate(600 200)"><g fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><path d="M-150 -50q-34 60-26 130 2 32 34 32h108q32 0 34-32 8-70-26-130z"/><path d="M-150 -50h124M-140 -50l-14-34h132l-14 34"/><path d="M-88 -10v76M-88 20c-22-3-34-16-37-36 22 3 34 16 37 36zM-88 20c22-3 34-16 37-36-22 3-34 16-37 36zM-88 56c-22-3-34-16-37-36 22 3 34 16 37 36zM-88 56c22-3 34-16 37-36-22 3-34 16-37 36z" stroke-width="7"/><path d="M110 112V-20"/><path d="M110 70c-34-4-54-24-60-56 34 4 54 24 60 56zM110 50c34-4 54-24 60-56-34 4-54 24-60 56z"/><g fill="#fff" stroke="none"><circle cx="110" cy="-118" r="11"/><circle cx="92" cy="-100" r="11"/><circle cx="128" cy="-100" r="11"/><circle cx="84" cy="-76" r="11"/><circle cx="110" cy="-84" r="11"/><circle cx="136" cy="-76" r="11"/><circle cx="90" cy="-50" r="11"/><circle cx="112" cy="-56" r="11"/><circle cx="132" cy="-50" r="11"/><circle cx="110" cy="-32" r="11"/></g></g></g>
+  <text x="600" y="392" text-anchor="middle" font-family="Poppins,Cairo,Segoe UI,Tahoma,Arial,sans-serif" font-size="56" font-weight="700" fill="#fff">Gu 2026 Harvest</text>
+  <text x="600" y="436" text-anchor="middle" font-family="Poppins,Cairo,Segoe UI,Tahoma,Arial,sans-serif" font-size="28" font-weight="500" fill="#fff" opacity=".82">Goosashada Gu' 2026 · حصاد الغو 2026 · Mavuno ya Gu 2026</text>
+  <rect x="0" y="517" width="1200" height="8" fill="#fff" opacity=".18"/>
+
+</svg>
