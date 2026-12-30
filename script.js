@@ -1335,6 +1335,7 @@
     { url: 'plant-taxonomy.html', cat: 'Dhirta', title: { so: 'Kala-soocidda Dhirta', en: 'Plant Taxonomy', ar: 'تصنيف النباتات', sw: 'Uainishaji wa Mimea' } },
     { url: 'fruits.html', cat: 'Dhirta', title: { so: 'Maktabadda Midhaha', en: 'Fruit Library', ar: 'مكتبة الفواكه', sw: 'Maktaba ya Matunda' } },
     { url: 'vegetables.html', cat: 'Dhirta', title: { so: 'Maktabadda Khudaarta', en: 'Vegetable Library', ar: 'مكتبة الخضروات', sw: 'Maktaba ya Mboga' } },
+    { url: 'cereals.html', cat: 'Dhirta', title: { so: 'Hadhuudh (Cereals)', en: 'Cereals', ar: 'الحبوب', sw: 'Nafaka' } },
     { url: 'fruit-mango.html', cat: 'Dhirta', title: { so: 'Cambe — Xog', en: 'Mango — Profile', ar: 'المانجو — ملف', sw: 'Embe — Wasifu' } },
     { url: 'fruit-banana.html', cat: 'Dhirta', title: { so: 'Moos — Xog', en: 'Banana — Profile', ar: 'الموز — ملف', sw: 'Ndizi — Wasifu' } },
     { url: 'fruit-orange.html', cat: 'Dhirta', title: { so: 'Oraanji — Xog', en: 'Orange — Profile', ar: 'البرتقال — ملف', sw: 'Chungwa — Wasifu' } },
@@ -1754,4 +1755,16 @@
     }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+
+/* Plant Science tabs: on a narrow screen, bring the current tab into view */
+(function () {
+  var tab = document.querySelector('.ps-tabs .is-active');
+  if (!tab) return;
+  function show() {
+    var bar = tab.parentNode, b = bar.getBoundingClientRect(), t = tab.getBoundingClientRect();
+    if (bar.scrollWidth > bar.clientWidth) bar.scrollLeft += t.left - b.left - (b.width - t.width) / 2;
+  }
+  show();
+  new MutationObserver(function () { setTimeout(show, 0); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 })();

@@ -5154,6 +5154,11 @@ a.dx-sample { text-decoration: none; }
 .dx-herb .dx-tag { background: #E3F4F1; color: #0B5F58; }
 .dx-head.dx-herb { background: linear-gradient(135deg, #0B5F58, #2BA899); }
 .dx-head.dx-herb .dx-big { color: #0F766E; }
+.dx-cereal .dx-ic, .dx-oil .dx-ic { background: #FBF3DC; color: #8A6100; }
+.dx-cereal .dx-tag, .dx-oil .dx-tag { background: #FBF3DC; color: #7A5600; }
+.dx-head.dx-cereal, .dx-head.dx-oil { background: linear-gradient(135deg, #6B4E00, #C79A1E); }
+.dx-head.dx-cereal .dx-big, .dx-head.dx-oil .dx-big { color: #8A6100; }
+.dx-full { padding: 2px 9px; border-radius: 999px; background: var(--navy-50); color: var(--navy-600); font-size: 11px; font-weight: 800; }
 .dx-chip small { margin-inline-start: 6px; font-size: 11.5px; font-weight: 800; opacity: .6; }
 .dx-regs { align-items: center; margin-top: 8px; }
 .dx-regs .dx-chip { padding: 5px 12px; font-size: 12.5px; }
@@ -5187,9 +5192,19 @@ html.dx-lock { overflow: hidden; scrollbar-gutter: stable; }
 [data-theme="dark"] .dx-veg .dx-tag { background: #16301b; color: #9fdc97; }
 [data-theme="dark"] .dx-pulse .dx-tag { background: #28321a; color: #c6da97; }
 [data-theme="dark"] .dx-herb .dx-tag { background: #12302d; color: #86d8cd; }
-[data-theme="dark"] .dx-crop .dx-tag { background: #352a10; color: #e6c668; }
+[data-theme="dark"] .dx-cereal .dx-tag, [data-theme="dark"] .dx-oil .dx-tag { background: #352a10; color: #e6c668; }
+[data-theme="dark"] .dx-full { background: #1b2b42; color: #b9d2f0; }
 [data-theme="dark"] .dx-anat li + li, [data-theme="dark"] .dx-navs { border-color: #263244; }
 [data-theme="dark"] .dx-did { background: #2b2412; border-color: #54441b; }
 [data-theme="dark"] .dx-did b { color: #f0cd6b; }
 [data-theme="dark"] .dx-did p { color: #e6d9b5; }
-[data-theme="dark"] .dx-pulse .dx-ic, [data-theme="dark"] .dx-herb .dx-ic, [data-theme="dark"] .dx-crop .dx-ic, [data-theme="dark"] .dx-fruit .dx-ic, [data-theme="dark"] .dx-veg .dx-ic { background: #1d2838; color: #b7d38f; }
+[data-theme="dark"] .dx-pulse .dx-ic, [data-theme="dark"] .dx-herb .dx-ic, [data-theme="dark"] .dx-cereal .dx-ic, [data-theme="dark"] .dx-oil .dx-ic, [data-theme="dark"] .dx-fruit .dx-ic, [data-theme="dark"] .dx-veg .dx-ic { background: #1d2838; color: #b7d38f; }
+/* plant science libraries: full directory */
+.ps-tabs.is-static { position: static; }
+.ps-cats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) { .ps-cats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .ps-cats { grid-template-columns: 1fr; } }
+.dx-lib { margin-top: 18px; }
+[data-dx-only="cereal"] .dx-az, [data-dx-only="cereal"] + .dx-regs, [data-dx-only="cereal"] .dx-regs { display: none; }   /* a short list needs no index */
+.dx-deep { margin: 36px 0 14px; font-size: 20px; font-weight: 800; color: var(--navy-700); }
+[data-theme="dark"] .dx-deep { color: #e5edf7; }

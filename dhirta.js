@@ -8,6 +8,8 @@
     return { id: p.i, cat: p.c, ic: p.ic, k: p.k, n: nm(p.n), sci: p.s, fam: p.m, short: nm(p.d), regs: o[0], raw: p }; });
   var root = document.getElementById('dx');
   if (!root || !DATA.length) return;
+  var only = (root.getAttribute('data-dx-only') || '').split(',').filter(Boolean);
+  if (only.length) DATA = DATA.filter(function (p) { return only.indexOf(p.cat) !== -1; });
 
   var UI = {
     ph:      { so: 'Raadi geed… (cambe, Solanaceae, Aasiya)', en: 'Search a plant… (mango, Solanaceae, Asia)', ar: 'ابحث عن نبات… (المانجو، آسيا)', sw: 'Tafuta mmea… (embe, Solanaceae, Asia)' },
@@ -18,6 +20,9 @@
     pulse:   { so: 'Digir', en: 'Pulse', ar: 'بقوليات', sw: 'Kunde' },
     herb:    { so: 'Xawaash & udgoon', en: 'Herb or spice', ar: 'أعشاب وتوابل', sw: 'Kiungo' },
     aka:     { so: 'Magacyo kale', en: 'Other Somali names', ar: 'أسماء صومالية أخرى', sw: 'Majina mengine ya Kisomali' },
+    cereal:  { so: 'Cereal', en: 'Cereal', ar: 'حبوب', sw: 'Nafaka' },
+    oil:     { so: 'Saliid & sonkor', en: 'Oil or sugar crop', ar: 'محصول زيتي أو سكري', sw: 'Zao la mafuta au sukari' },
+    full:    { so: 'Bog dheer', en: 'Full page', ar: 'صفحة كاملة', sw: 'Ukurasa kamili' },
     crop:    { so: 'Dalag kale', en: 'Field crop', ar: 'محصول حقلي', sw: 'Zao la shambani' },
     eco:     { so: 'Shuruudaha beerista (FAO)', en: 'Growing conditions (FAO)', ar: 'ظروف الزراعة (الفاو)', sw: 'Mahitaji ya kilimo (FAO)' },
     temp:    { so: 'Heerkulka ugu fiican', en: 'Best temperature', ar: 'الحرارة المثلى', sw: 'Joto bora' },
@@ -112,7 +117,8 @@
       var alt = l === 'en' ? p.n.so : p.n.en;
       html += '<a class="dx-row dx-' + p.cat + '" href="#p-' + p.id + '" data-id="' + p.id + '">' +
         '<span class="dx-ic">' + icon(p) + '</span>' +
-        '<span class="dx-main"><span class="dx-name"><b>' + esc(p.n[l]) + '</b><span class="dx-alt">' + esc(alt) + '</span></span>' +
+        '<span class="dx-main"><span class="dx-name"><b>' + esc(p.n[l]) + '</b><span class="dx-alt">' + esc(alt) + '</span>' +
+        ((p.raw.l || []).some(function (k) { return k[1] === 'profile'; }) ? '<span class="dx-full">' + esc(t(UI.full)) + '</span>' : '') + '</span>' +
         '<span class="dx-sci">' + sci(p) + ' · ' + esc(p.fam) + '</span>' +
         '<span class="dx-short">' + esc(t(p.short)) + '</span></span>' +
         '<span class="dx-meta"><span class="dx-tag">' + esc(t(UI[p.cat])) + '</span><span class="dx-reg">' + esc(regTxt(p)) + '</span></span>' +
